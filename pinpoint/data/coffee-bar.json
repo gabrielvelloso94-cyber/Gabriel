@@ -1,0 +1,357 @@
+{
+  "pdfName": "Pinpoint-Cafe-Coffee-Bar-Standards.pdf",
+  "eyebrow": "Operations Manual · 01",
+  "title": "Coffee Bar Standards",
+  "footer": "Coffee Bar Standards",
+  "edition": "Barista Team · Edition 1",
+  "coverPhoto": "lox-toast-latte.jpg",
+  "intro": "Every drink at Pinpoint should taste the same no matter who makes it or which location you walk into. This manual is the house standard: the espresso recipe, the milk, and the build for every drink on the bar. Follow it step by step, and when in doubt, ask your lead.",
+  "chapters": [
+    {
+      "title": "Espresso",
+      "subtitle": "The house shot every drink is built on. Check it at opening and every time the grind changes.",
+      "photo": "lox-toast-latte.jpg",
+      "blocks": [
+        {
+          "type": "stats",
+          "heading": "The house double shot",
+          "items": [
+            { "value": "18 g", "label": "Dose in" },
+            { "value": "36 g", "label": "Yield out (~2 oz)" },
+            { "value": "25–30 s", "label": "Shot time" },
+            { "value": "1 : 2", "label": "Brew ratio" }
+          ]
+        },
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "steps",
+                "heading": "Pulling a shot",
+                "items": [
+                  "Remove the portafilter, knock out the old puck, wipe the basket dry.",
+                  "**Purge** the group head for 2 seconds.",
+                  "Grind **18 g** into the basket. Check it on the scale.",
+                  "Distribute evenly, then **tamp level** with firm, even pressure.",
+                  "Wipe grounds off the rim, lock in and **start the shot right away**.",
+                  "Watch the time and the scale: stop at **36 g**.",
+                  "Use the shot within **10 seconds**. Shots left sitting go in the sink."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "table",
+                "heading": "Dialing in",
+                "hint": "change one thing at a time",
+                "headers": ["If the shot is…", "Then…"],
+                "rows": [
+                  ["Under 25 s / sour / thin", "Grind **finer**"],
+                  ["Over 30 s / bitter / dry", "Grind **coarser**"],
+                  ["Channeling / spurting", "Re-distribute and re-tamp level"],
+                  ["Uneven between spouts", "Check the tamp is level"]
+                ]
+              },
+              {
+                "type": "callout",
+                "kind": "tip",
+                "label": "Dial-in routine",
+                "items": [
+                  "At opening: pull and taste 2 shots before serving.",
+                  "Re-check after every grind change and at every shift change.",
+                  "Write the grind setting on the bar log."
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Milk",
+      "subtitle": "Same temperature, same texture, every cup.",
+      "blocks": [
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "table",
+                "heading": "Targets",
+                "headers": ["Milk", "Steam to"],
+                "rows": [
+                  ["Whole / 2% / nonfat", "**140–155 °F**"],
+                  ["Oat / almond / soy", "**130–140 °F** (burns above)"],
+                  ["Kids temp", "**120 °F**"],
+                  ["Extra hot (on request)", "**165 °F** max"]
+                ]
+              },
+              {
+                "type": "table",
+                "heading": "Foam by drink",
+                "headers": ["Drink", "Foam"],
+                "rows": [
+                  ["Latte", "Thin, glossy microfoam (~¼ in)"],
+                  ["Flat white / Cortado", "Very thin, silky"],
+                  ["Cappuccino", "Thick, airy (~½ in or more)"],
+                  ["Chai / Matcha latte", "Same as latte"]
+                ]
+              }
+            ],
+            [
+              {
+                "type": "steps",
+                "heading": "Steaming",
+                "items": [
+                  "Pour **cold** milk into a **clean** pitcher, just below the spout.",
+                  "Purge the steam wand.",
+                  "Tip of the wand just under the surface. Open the steam fully.",
+                  "**Stretch** (gentle paper-tearing sound) until the pitcher is lukewarm.",
+                  "Lower the tip slightly and **spin** the milk into a whirlpool.",
+                  "Stop at target temp. Close steam, **wipe and purge** the wand.",
+                  "Tap and swirl until glossy. Pour right away."
+                ]
+              },
+              {
+                "type": "callout",
+                "kind": "warning",
+                "label": "Never",
+                "items": [
+                  "Re-steam milk. Use fresh milk for every drink.",
+                  "Leave milk on the wand. Wipe and purge every single time."
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hot Drinks",
+      "subtitle": "Two cup sizes: 12 oz and 16 oz. Both get a double shot unless the guest asks for an extra.",
+      "blocks": [
+        {
+          "type": "table",
+          "heading": "Syrup and sauce pumps",
+          "hint": "1 pump = ¼ oz",
+          "headers": ["Drink", "12 oz", "16 oz"],
+          "rows": [
+            ["Flavored latte (syrup)", "3 pumps", "4 pumps"],
+            ["Mocha (chocolate sauce)", "3 pumps", "4 pumps"],
+            ["Extra flavor (on request)", "+1 pump", "+1 pump"]
+          ]
+        },
+        {
+          "type": "recipes",
+          "sizes": ["12 oz", "16 oz"],
+          "items": [
+            {
+              "name": "Espresso",
+              "tag": "Demitasse",
+              "build": [["House double shot", "2 oz"]],
+              "steps": ["Pull the shot straight into a warm demitasse cup.", "Serve with a saucer and a small spoon."],
+              "finish": "Crema intact, served immediately."
+            },
+            {
+              "name": "Americano",
+              "build": [["Double shot", ["2 oz", "2 oz"]], ["Hot water", ["to ½ in below rim", "to ½ in below rim"]]],
+              "steps": ["Fill the cup with hot water first.", "Pull the shot on top of the water.", "Lid if to-go."],
+              "finish": "Water first keeps the crema on top."
+            },
+            {
+              "name": "Cortado",
+              "tag": "4.5 oz glass",
+              "build": [["Double shot", "2 oz"], ["Steamed milk, thin foam", "2 oz"]],
+              "steps": ["Pull the shot into the glass.", "Steam milk with very little foam.", "Pour gently to equal parts."],
+              "finish": "Small heart or dot on top.",
+              "allergens": "Milk"
+            },
+            {
+              "name": "Cappuccino",
+              "build": [["Double shot", ["2 oz", "2 oz"]], ["Steamed milk + thick foam", ["to fill", "to fill"]]],
+              "steps": ["Pull the shot into the cup.", "Steam milk with **lots of foam**.", "Pour so the cup is about half milk, half foam."],
+              "finish": "Cup feels light; tall dome of foam.",
+              "allergens": "Milk"
+            },
+            {
+              "name": "Latte",
+              "build": [["Double shot", ["2 oz", "2 oz"]], ["Steamed milk", ["~9 oz", "~13 oz"]]],
+              "steps": ["Pull the shot into the cup.", "Steam milk to latte texture.", "Pour, finishing with latte art."],
+              "finish": "Heart, tulip or rosetta. Centered.",
+              "allergens": "Milk"
+            },
+            {
+              "name": "Flavored Latte",
+              "description": "Vanilla, caramel, hazelnut or any syrup on the board.",
+              "build": [["Syrup", ["3 pumps", "4 pumps"]], ["Double shot", ["2 oz", "2 oz"]], ["Steamed milk", ["~8 oz", "~12 oz"]]],
+              "steps": ["Pump syrup into the cup.", "Pull the shot on top and stir.", "Steam milk and pour with latte art."],
+              "finish": "Mark the flavor on the lid if to-go.",
+              "allergens": "Milk"
+            },
+            {
+              "name": "Mocha",
+              "build": [["Chocolate sauce", ["3 pumps", "4 pumps"]], ["Double shot", ["2 oz", "2 oz"]], ["Steamed milk", ["~8 oz", "~12 oz"]]],
+              "steps": ["Pump sauce into the cup.", "Pull the shot on top and **stir until smooth**.", "Steam milk and pour."],
+              "finish": "Whipped cream only if requested.",
+              "allergens": "Milk"
+            },
+            {
+              "name": "Chai Latte",
+              "build": [["Chai concentrate", ["4 oz", "6 oz"]], ["Milk", ["4 oz", "6 oz"]]],
+              "steps": ["Pour chai and milk into the pitcher (1 : 1).", "Steam together to latte texture.", "Pour into the cup."],
+              "finish": "Light dust of cinnamon.",
+              "allergens": "Milk"
+            },
+            {
+              "name": "Matcha Latte",
+              "build": [["Matcha powder", ["2 g (1 tsp)", "3 g (1½ tsp)"]], ["Hot water (175 °F)", ["1 oz", "1.5 oz"]], ["Steamed milk", ["~10 oz", "~14 oz"]]],
+              "steps": ["Sift matcha into the cup.", "Add hot water and **whisk until no lumps**.", "Steam milk and pour on top."],
+              "finish": "Smooth, bright green, no clumps.",
+              "allergens": "Milk"
+            },
+            {
+              "name": "Drip Coffee",
+              "build": [["Fresh brewed coffee", ["12 oz", "16 oz"]]],
+              "steps": ["Check the brew time on the airpot label.", "Pour, leaving room for cream if asked."],
+              "finish": "Brewed coffee is good for **30 minutes**. After that, dump and brew fresh."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Iced & Cold",
+      "subtitle": "Same recipes over ice. Ice goes in first, always to the same line.",
+      "photo": "tumbler.jpg",
+      "blocks": [
+        {
+          "type": "recipes",
+          "sizes": ["12 oz", "16 oz"],
+          "items": [
+            {
+              "name": "Cold Brew",
+              "build": [["Ice", ["to the top", "to the top"]], ["Cold brew concentrate", ["4 oz", "6 oz"]], ["Cold water", ["4 oz", "6 oz"]]],
+              "steps": ["Fill the cup with ice.", "Add concentrate, then water (1 : 1).", "Leave room for milk if asked."],
+              "finish": "Lid and straw."
+            },
+            {
+              "name": "Iced Americano",
+              "build": [["Ice", ["to the top", "to the top"]], ["Cold water", ["~6 oz", "~9 oz"]], ["Double shot", ["2 oz", "2 oz"]]],
+              "steps": ["Fill the cup with ice.", "Add cold water.", "Pour the shot on top."],
+              "finish": "Lid and straw."
+            },
+            {
+              "name": "Iced Latte",
+              "description": "For flavored iced lattes, add syrup first (3 / 4 pumps) and stir with the shot.",
+              "build": [["Double shot", ["2 oz", "2 oz"]], ["Ice", ["to the top", "to the top"]], ["Cold milk", ["~6 oz", "~9 oz"]]],
+              "steps": ["Pull the shot (and syrup, if any) into a small pitcher.", "Fill the cup with ice and pour milk.", "Pour the shot over the top."],
+              "finish": "Shot floats on top for a layered look.",
+              "allergens": "Milk"
+            },
+            {
+              "name": "Iced Mocha",
+              "build": [["Chocolate sauce", ["3 pumps", "4 pumps"]], ["Double shot", ["2 oz", "2 oz"]], ["Ice", ["to the top", "to the top"]], ["Cold milk", ["~6 oz", "~9 oz"]]],
+              "steps": ["Stir sauce and hot shot together until smooth.", "Fill the cup with ice and milk.", "Pour the chocolate shot on top. Stir."],
+              "finish": "Lid and straw.",
+              "allergens": "Milk"
+            },
+            {
+              "name": "Iced Chai",
+              "build": [["Ice", ["to the top", "to the top"]], ["Chai concentrate", ["4 oz", "6 oz"]], ["Cold milk", ["4 oz", "6 oz"]]],
+              "steps": ["Fill the cup with ice.", "Pour chai, then milk.", "Stir."],
+              "finish": "Lid and straw.",
+              "allergens": "Milk"
+            },
+            {
+              "name": "Iced Matcha Latte",
+              "build": [["Matcha powder", ["2 g", "3 g"]], ["Water (175 °F)", ["1 oz", "1.5 oz"]], ["Ice", ["to the top", "to the top"]], ["Cold milk", ["~7 oz", "~10 oz"]]],
+              "steps": ["Whisk matcha and water until smooth.", "Fill the cup with ice and milk.", "Pour matcha on top."],
+              "finish": "Green layer on top of the milk.",
+              "allergens": "Milk"
+            }
+          ]
+        },
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "steps",
+                "heading": "Cold brew batch",
+                "hint": "makes ~1 gallon of concentrate",
+                "items": [
+                  "Grind **2 lb** coffee on the **coarsest** setting.",
+                  "Put the grounds in the filter bag and add **1 gallon** cold filtered water.",
+                  "Push the bag down so all grounds are wet. Cover.",
+                  "Steep in the fridge **16–18 hours**.",
+                  "Remove the bag and let it drain. Do not squeeze.",
+                  "Bottle, **label** with date and initials, refrigerate."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "table",
+                "heading": "Holding times",
+                "headers": ["Item", "Good for"],
+                "rows": [
+                  ["Cold brew concentrate", "**7 days** refrigerated"],
+                  ["Brewed drip coffee", "**30 min** in the airpot"],
+                  ["Chai concentrate (opened)", "Per carton, max **7 days**"],
+                  ["Milk (opened)", "Per date, max **5 days**"],
+                  ["Espresso shot", "**10 seconds**"]
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Hand-off",
+      "subtitle": "The last 10 seconds are what the guest remembers.",
+      "blocks": [
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "steps",
+                "heading": "Every drink, before it leaves the bar",
+                "items": [
+                  "**Check the ticket**: size, milk, flavor, hot or iced, extras.",
+                  "Wipe the cup. No drips, no sauce on the outside.",
+                  "Lid on tight, sleeve on hot to-go drinks.",
+                  "**Call the guest's name and the drink**. Make eye contact and smile.",
+                  "Place it on the hand-off counter, handle facing the guest."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "kind": "tip",
+                "label": "If something is wrong",
+                "items": [
+                  "Remake it, no questions asked.",
+                  "Say sorry once, then fix it fast.",
+                  "Tell your lead so we can log it and learn."
+                ]
+              },
+              {
+                "type": "list",
+                "heading": "Bar always looks like this",
+                "items": [
+                  "Counter dry and clean, no used pitchers sitting out.",
+                  "Bar towels: one for the wand, one for the counter.",
+                  "Cups, lids and sleeves stocked for the next rush."
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

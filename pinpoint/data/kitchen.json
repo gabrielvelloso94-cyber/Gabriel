@@ -1,0 +1,285 @@
+{
+  "pdfName": "Pinpoint-Cafe-Kitchen-Standards.pdf",
+  "eyebrow": "Operations Manual · 02",
+  "title": "Food, Açaí & Smoothies",
+  "footer": "Food, Açaí & Smoothies",
+  "edition": "Kitchen Team · Edition 1",
+  "coverPhoto": "rice-bowls.jpg",
+  "intro": "Fresh food, built the same way every time. Each item has one card: what goes in, how much, and the order to build it. Portion with the right scoop, plate it like the photo, and check the card when you are not sure.",
+  "chapters": [
+    {
+      "title": "Before You Start",
+      "subtitle": "The rules for every item in this manual.",
+      "blocks": [
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "steps",
+                "heading": "Every time you step on the line",
+                "items": [
+                  "**Wash your hands** for 20 seconds.",
+                  "Put on **gloves** before touching ready-to-eat food (toast, fruit, toppings).",
+                  "Check the **sanitizer bucket** is fresh and in range.",
+                  "Pull only what you need from the fridge. Close the door.",
+                  "Check **labels and dates** on everything you use."
+                ]
+              },
+              {
+                "type": "callout",
+                "kind": "warning",
+                "label": "Allergies",
+                "items": [
+                  "When a guest says **allergy**, tell the lead and change gloves.",
+                  "Use a **clean** blender jar, board and knife.",
+                  "Peanut butter, nuts, granola and honey never touch an allergy order.",
+                  "If you are not 100% sure it is safe, say so. Never guess."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "table",
+                "heading": "Portion tools",
+                "hint": "use the tool, not your eye",
+                "headers": ["Tool", "Holds", "Used for"],
+                "rows": [
+                  ["#8 scoop (gray)", "4 oz", "Açaí base top-up"],
+                  ["#16 scoop (blue)", "2 oz", "Granola, mashed avocado"],
+                  ["#30 scoop (black)", "1 oz", "Cream cheese, nut butter"],
+                  ["1 cup measure", "8 oz", "Smoothie fruit"],
+                  ["Squeeze bottle", "—", "Honey and sauce drizzle"]
+                ]
+              },
+              {
+                "type": "list",
+                "heading": "Plating rules",
+                "items": [
+                  "Build in the **same order** shown on the card.",
+                  "Toppings in **neat rows**, not piled in the middle.",
+                  "Wipe the rim of the bowl or plate before it goes out.",
+                  "If it does not look like the photo, fix it before it leaves."
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Açaí Bowls",
+      "subtitle": "A thick, spoonable base and clean rows of toppings. Bowls are served in the 16 oz bowl.",
+      "photo": "acai-bowl.jpg",
+      "blocks": [
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "steps",
+                "heading": "The açaí base",
+                "hint": "one bowl",
+                "items": [
+                  "Run **2 frozen açaí packs** (100 g each) under warm water for 5 seconds. Break into pieces.",
+                  "Add packs, **½ frozen banana** and **2 oz** liquid (apple juice or almond milk) to the jar.",
+                  "Blend on **low**, using the tamper to push it down.",
+                  "Stop as soon as it is smooth. It should hold a spoon standing up.",
+                  "Scoop into the bowl and smooth the top flat."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "kind": "tip",
+                "label": "Texture",
+                "items": [
+                  "Too thick? Add liquid **½ oz** at a time.",
+                  "Too runny? Add more frozen fruit. Never add ice.",
+                  "Do not over-blend: heat melts the base."
+                ]
+              },
+              {
+                "type": "list",
+                "heading": "Topping order",
+                "items": [
+                  "Granola goes on **last, right before serving**, so it stays crunchy.",
+                  "Fruit in rows: banana arc on one side, berries next to it.",
+                  "Finish with the drizzle and the small toppings (coconut, seeds)."
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "recipes",
+          "items": [
+            {
+              "name": "Classic Açaí Bowl",
+              "tag": "16 oz bowl",
+              "build": [["Açaí base", "1 batch"], ["Banana, sliced", "½ banana"], ["Strawberries, sliced", "3 berries"], ["Blueberries", "1 oz"], ["Granola", "#16 scoop"], ["Shredded coconut", "1 tbsp"], ["Honey", "1 drizzle"]],
+              "steps": ["Make the base and smooth it into the bowl.", "Banana arc along one side.", "Strawberries and blueberries in rows next to it.", "Granola in the open space.", "Coconut on top, honey drizzle in a zig-zag."],
+              "finish": "Like the photo: clean rows, granola on last.",
+              "allergens": "May contain nuts (granola)"
+            },
+            {
+              "name": "PB Power Bowl",
+              "tag": "16 oz bowl",
+              "build": [["Açaí base", "1 batch"], ["Banana, sliced", "½ banana"], ["Granola", "#16 scoop"], ["Peanut butter", "#30 scoop"], ["Cacao nibs", "1 tsp"], ["Honey", "1 drizzle"]],
+              "steps": ["Make the base and smooth it into the bowl.", "Banana arc along one side.", "Granola in the open space.", "Warm peanut butter 10 s and drizzle across.", "Cacao nibs and honey to finish."],
+              "allergens": "Peanut, may contain nuts"
+            },
+            {
+              "name": "Tropical Bowl",
+              "tag": "16 oz bowl",
+              "build": [["Açaí base", "1 batch"], ["Mango, diced", "2 oz"], ["Pineapple, diced", "2 oz"], ["Banana, sliced", "½ banana"], ["Granola", "#16 scoop"], ["Shredded coconut", "1 tbsp"]],
+              "steps": ["Make the base and smooth it into the bowl.", "Mango, pineapple and banana in three rows.", "Granola in the open space.", "Coconut on top."],
+              "allergens": "May contain nuts (granola)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Smoothies",
+      "subtitle": "One size: 16 oz. Liquid first, frozen fruit last, blend until completely smooth.",
+      "blocks": [
+        {
+          "type": "steps",
+          "heading": "Every smoothie, same order",
+          "items": [
+            "**Liquid first** in the jar (it helps the blades spin).",
+            "Then soft ingredients: yogurt, nut butter, fresh fruit, greens.",
+            "**Frozen fruit and ice last.**",
+            "Blend on the smoothie program (or low to high, about 45 seconds) until there are **no chunks**.",
+            "Pour into the cup, lid and straw. Rinse the jar right away."
+          ]
+        },
+        {
+          "type": "recipes",
+          "sizes": ["16 oz"],
+          "items": [
+            {
+              "name": "Berry Blast",
+              "build": [["Almond milk", "6 oz"], ["Greek yogurt", "2 oz"], ["Frozen mixed berries", "1 cup"], ["Frozen banana", "½ banana"], ["Honey", "½ oz"]],
+              "steps": ["Liquid, yogurt and honey in the jar.", "Berries and banana on top.", "Blend until smooth."],
+              "finish": "Deep purple, no seeds clumped.",
+              "allergens": "Milk, tree nuts (almond)"
+            },
+            {
+              "name": "Mango Tropical",
+              "build": [["Orange juice", "6 oz"], ["Frozen mango", "1 cup"], ["Frozen pineapple", "½ cup"], ["Frozen banana", "½ banana"]],
+              "steps": ["Juice in the jar.", "Mango, pineapple and banana on top.", "Blend until smooth."],
+              "finish": "Bright orange-yellow, thick.",
+              "allergens": "None"
+            },
+            {
+              "name": "Green Machine",
+              "build": [["Almond milk", "6 oz"], ["Spinach", "1 handful (1 oz)"], ["Frozen banana", "½ banana"], ["Frozen pineapple", "½ cup"], ["Avocado", "¼ avocado"]],
+              "steps": ["Milk and spinach in the jar. Blend 10 s to break the greens.", "Add banana, pineapple, avocado.", "Blend until smooth."],
+              "finish": "Even green, no leaf bits.",
+              "allergens": "Tree nuts (almond)"
+            },
+            {
+              "name": "PB Banana",
+              "build": [["Milk (any)", "8 oz"], ["Peanut butter", "#30 scoop"], ["Frozen banana", "1 banana"], ["Honey", "½ oz"], ["Ice", "½ cup"]],
+              "steps": ["Milk, peanut butter and honey in the jar.", "Banana and ice on top.", "Blend until smooth."],
+              "finish": "Creamy, light tan.",
+              "allergens": "Peanut, milk"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "tip",
+          "label": "Add-ons",
+          "items": [
+            "Protein powder: **1 scoop**, add with the liquid.",
+            "Swap milk: oat, almond or whole. Always ask about allergies first.",
+            "Add-ons are rung in on the register before you make the drink."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Toasts & Breakfast",
+      "subtitle": "Toast to order, top while it is still warm, serve right away.",
+      "photo": "avocado-toast.jpg",
+      "blocks": [
+        {
+          "type": "recipes",
+          "items": [
+            {
+              "name": "Avocado Toast",
+              "tag": "1 thick slice",
+              "build": [["Sourdough, thick slice", "1 slice"], ["Mashed avocado mix", "#16 scoop (2 oz)"], ["Everything seasoning", "½ tsp"], ["Flaky salt", "1 pinch"], ["Chili flakes (optional)", "1 pinch"]],
+              "steps": ["Toast the bread until golden and crisp.", "Spread avocado edge to edge with the back of the scoop.", "Sprinkle seasoning, salt and chili evenly.", "Cut on the diagonal if dining in."],
+              "finish": "Like the photo: green to the edges, seeds all over.",
+              "allergens": "Wheat, sesame"
+            },
+            {
+              "name": "Lox Toast",
+              "tag": "1 thick slice",
+              "build": [["Sourdough or multigrain slice", "1 slice"], ["Cream cheese", "#30 scoop (1 oz)"], ["Smoked salmon", "2 oz"], ["Capers", "1 tsp"], ["Red onion, thin sliced", "3–4 rings"], ["Everything seasoning", "½ tsp"]],
+              "steps": ["Toast the bread until golden.", "Spread cream cheese edge to edge.", "Lay salmon flat to cover the toast.", "Top with onion and capers, then seasoning.", "Cut on the diagonal."],
+              "finish": "Salmon covers the whole toast.",
+              "allergens": "Fish, milk, wheat, sesame"
+            },
+            {
+              "name": "Bagel & Cream Cheese",
+              "tag": "1 bagel",
+              "build": [["Bagel (plain or everything)", "1"], ["Cream cheese", "2 × #30 scoop (2 oz)"]],
+              "steps": ["Slice the bagel and toast cut-side.", "Spread cream cheese on both halves.", "Wrap or plate."],
+              "finish": "To-go: cream cheese on the side if asked.",
+              "allergens": "Wheat, milk, sesame (everything)"
+            },
+            {
+              "name": "Breakfast Burrito",
+              "tag": "1 burrito",
+              "build": [["Flour tortilla, 12 in", "1"], ["Scrambled eggs", "2 eggs (4 oz)"], ["Breakfast potatoes", "3 oz"], ["Shredded cheese", "1 oz"], ["Bacon, cooked", "2 strips"], ["Salsa (side)", "2 oz cup"]],
+              "steps": ["Warm the tortilla on the flat top, 10 s each side.", "Eggs, potatoes, cheese and bacon in a line in the center.", "Fold sides in, roll tight.", "Grill seam-side down until golden. Cut in half.", "Eggs must reach **155 °F**."],
+              "finish": "Wrapped in foil, cut side up, salsa on the side.",
+              "allergens": "Egg, milk, wheat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Prep & Shelf Life",
+      "subtitle": "Prep in the morning, label everything, throw out on time.",
+      "blocks": [
+        {
+          "type": "table",
+          "heading": "Prep list",
+          "hint": "every item labeled with name, date, time and initials",
+          "headers": ["Item", "How to prep", "Store", "Good for"],
+          "rows": [
+            ["Mashed avocado mix", "4 avocados + 1 oz lemon juice + 1 tsp salt. Mash, press film onto the surface.", "Fridge", "**Same day**"],
+            ["Strawberries, sliced", "Wash, hull, slice ¼ in.", "Fridge, lined container", "**2 days**"],
+            ["Mango / pineapple, diced", "Peel, dice ½ in.", "Fridge", "**3 days**"],
+            ["Banana", "Slice **to order only**.", "Counter", "—"],
+            ["Frozen banana", "Peel, halve, freeze on a sheet tray, then bag.", "Freezer", "**1 month**"],
+            ["Red onion, sliced", "Slice thin rings.", "Fridge", "**3 days**"],
+            ["Scrambled eggs (batch)", "Cook, cool fast, hold cold.", "Fridge", "**Same day**"],
+            ["Breakfast potatoes", "Dice, roast until crisp.", "Fridge", "**3 days**"],
+            ["Granola", "Keep sealed.", "Dry storage", "Per package date"],
+            ["Smoked salmon (opened)", "Keep wrapped.", "Fridge", "**3 days**"],
+            ["Açaí packs", "Keep frozen until use.", "Freezer", "Per package date"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "warning",
+          "label": "When in doubt, throw it out",
+          "items": [
+            "No label = throw it out.",
+            "Past the date = throw it out, even if it looks fine.",
+            "Write it on the waste log so we can prep less next time."
+          ]
+        }
+      ]
+    }
+  ]
+}

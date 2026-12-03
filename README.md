@@ -1,5 +1,8 @@
 # Matcha On Ice Cafe — Documents
 
+> This repo also holds the **Pinpoint Cafe** operations manuals, a separate brand with its own
+> build — see [`pinpoint/README.md`](pinpoint/README.md).
+
 A4 portrait catalogue / technical-sheet PDFs for Matcha On Ice Cafe. Each document is its
 own JSON file and build script. Four of the five documents share one brand system — fonts,
 palette, cover, dividers, page furniture — defined once in `build/common.py`. The Equipment

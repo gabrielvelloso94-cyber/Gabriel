@@ -1,0 +1,441 @@
+{
+  "pdfName": "Pinpoint-Cafe-Operations-Organization.pdf",
+  "eyebrow": "Operations Manual · 03",
+  "title": "Operations & Organization",
+  "footer": "Operations & Organization",
+  "edition": "All Team Members · Edition 1",
+  "coverPhoto": "tumbler.jpg",
+  "intro": "How we open, run, clean and close a Pinpoint Cafe. Every location follows the same routine so anyone can walk into any store and know where things are and what needs to happen. Print the checklists, keep them on the clipboard, and initial them every shift.",
+  "chapters": [
+    {
+      "title": "Opening",
+      "subtitle": "Start 30 minutes before doors open. Everything on this list is done before the first guest walks in.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "groups": [
+            {
+              "label": "Bar",
+              "items": [
+                "Turn on the espresso machine and grinder",
+                "Fill the bean hopper",
+                "Pull and taste 2 shots. Dial in.",
+                "Write grind setting on the bar log",
+                "Brew first batch of drip coffee",
+                "Stock milks, check dates",
+                "Check cold brew and chai levels",
+                "Stock cups, lids, sleeves, straws",
+                "Fresh bar towels and sanitizer bucket"
+              ]
+            },
+            {
+              "label": "Kitchen",
+              "items": [
+                "Check and log fridge + freezer temps",
+                "Turn on toaster and flat top",
+                "Do the morning prep list",
+                "Label everything prepped today",
+                "Throw out anything expired",
+                "Fill sanitizer bucket, test with strip",
+                "Blenders and jars clean and in place",
+                "Toppings stocked and covered"
+              ]
+            },
+            {
+              "label": "Front",
+              "items": [
+                "Count the register drawer",
+                "Turn on POS and card readers",
+                "Check online orders are on",
+                "Pastry case stocked and labeled",
+                "Tables and chairs wiped and set",
+                "Floor swept, entry clean",
+                "Restroom checked and stocked",
+                "Music on, lights on, doors open on time"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "heading": "Sign-off",
+          "headers": ["Date", "Opened by", "Fridge °F", "Freezer °F", "Lead initials"],
+          "rows": [["", "", "", "", ""], ["", "", "", "", ""], ["", "", "", "", ""]]
+        }
+      ]
+    },
+    {
+      "title": "During the Shift",
+      "subtitle": "Clean as you go. The store should look ready for opening at any minute of the day.",
+      "blocks": [
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "table",
+                "heading": "Every hour",
+                "headers": ["Task", "Who"],
+                "rows": [
+                  ["Wipe counters, bar and hand-off", "Bar"],
+                  ["Check tables, clear and wipe", "Front"],
+                  ["Restock cups, lids, napkins", "Front"],
+                  ["Check restroom", "Front"],
+                  ["Brew fresh drip (every 30 min)", "Bar"],
+                  ["Restock toppings and fruit", "Kitchen"]
+                ]
+              },
+              {
+                "type": "table",
+                "heading": "Every 4 hours",
+                "headers": ["Task", "Who"],
+                "rows": [
+                  ["Change sanitizer bucket", "Kitchen"],
+                  ["Check and log fridge temps", "Lead"],
+                  ["Take out trash and recycling", "Front"]
+                ]
+              }
+            ],
+            [
+              {
+                "type": "steps",
+                "heading": "Shift change",
+                "items": [
+                  "Outgoing person leaves the station **stocked and clean**.",
+                  "Tell the next person what is low, what is prepped, and any open orders.",
+                  "Re-taste espresso after the handover.",
+                  "Lead counts the drawer if the cashier changes."
+                ]
+              },
+              {
+                "type": "callout",
+                "kind": "tip",
+                "label": "Slow moment?",
+                "items": [
+                  "Restock, then prep, then deep-clean one spot.",
+                  "Never stand still: there is always something to wipe."
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "steps",
+                "heading": "Guest service",
+                "items": [
+                  "**Greet** every guest within 10 seconds, even if you are busy.",
+                  "Smile, make eye contact, use their name when you know it.",
+                  "Repeat the order back. **Ask about allergies** for food.",
+                  "Call the name and the item at hand-off.",
+                  "Thank them. \"See you tomorrow\" beats \"have a nice day\"."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "list",
+                "heading": "Uniform & hygiene",
+                "items": [
+                  "Clean Pinpoint shirt and apron, closed-toe non-slip shoes.",
+                  "Hair tied back; hat or hair tie in the kitchen.",
+                  "Short clean nails, no nail polish on the food line.",
+                  "No phone on the line. Phones stay in the back.",
+                  "Sick (vomiting, diarrhea, fever)? **Call the lead, do not come in.**"
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Closing",
+      "subtitle": "Start the close 30 minutes before doors lock. Leave the store ready for the opener.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "groups": [
+            {
+              "label": "Bar",
+              "items": [
+                "Backflush both groups with detergent",
+                "Soak portafilters and baskets",
+                "Clean and purge steam wands",
+                "Empty and clean drip trays",
+                "Empty grinder chute, brush clean",
+                "Dump drip coffee, wash airpots",
+                "Wash pitchers, jars and tools",
+                "Wipe machine outside, turn off"
+              ]
+            },
+            {
+              "label": "Kitchen",
+              "items": [
+                "Wrap, label and store all food",
+                "Throw out same-day items",
+                "Clean toaster, flat top, blenders",
+                "Wash, rinse, sanitize all dishes",
+                "Wipe and sanitize all surfaces",
+                "Log fridge + freezer temps",
+                "Write tomorrow's prep list",
+                "Empty trash, new liners"
+              ]
+            },
+            {
+              "label": "Front",
+              "items": [
+                "Count drawer, drop the deposit",
+                "Close POS and online orders",
+                "Empty pastry case, wipe glass",
+                "Wipe and stack tables and chairs",
+                "Restock everything for opening",
+                "Clean restroom",
+                "Sweep and mop the floor",
+                "Lights off, alarm on, doors locked"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "heading": "Sign-off",
+          "headers": ["Date", "Closed by", "Fridge °F", "Freezer °F", "Lead initials"],
+          "rows": [["", "", "", "", ""], ["", "", "", "", ""], ["", "", "", "", ""]]
+        }
+      ]
+    },
+    {
+      "title": "Cleaning Schedule",
+      "subtitle": "Daily tasks are in the opening and closing lists. These are the weekly and monthly ones. Initial when done.",
+      "blocks": [
+        {
+          "type": "table",
+          "heading": "Weekly",
+          "headers": ["Task", "Day", "Done by"],
+          "rows": [
+            ["Clean inside of fridges, throw out old items", "Monday", ""],
+            ["Soak espresso machine gaskets and shower screens", "Tuesday", ""],
+            ["Grinder burr chamber deep clean", "Wednesday", ""],
+            ["Clean ice machine bin and scoop", "Thursday", ""],
+            ["Wipe walls, shelves and under equipment", "Friday", ""],
+            ["Organize dry storage, check dates", "Saturday", ""],
+            ["Wash floor mats, clean drains", "Saturday", ""]
+          ]
+        },
+        {
+          "type": "table",
+          "heading": "Monthly",
+          "headers": ["Task", "Week", "Done by"],
+          "rows": [
+            ["Descale / clean hot water tower and kettle", "Week 1", ""],
+            ["Check and replace water filter (if due)", "Week 1", ""],
+            ["Deep clean freezer, defrost if needed", "Week 2", ""],
+            ["Clean hood, vents and light fixtures", "Week 3", ""],
+            ["Check pest control station / log", "Week 4", ""],
+            ["Calibrate thermometers (ice water = 32 °F)", "Week 4", ""]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Food Safety",
+      "subtitle": "The numbers everyone needs to know.",
+      "blocks": [
+        {
+          "type": "stats",
+          "heading": "Temperatures",
+          "items": [
+            { "value": "≤ 41 °F", "label": "Fridge" },
+            { "value": "≤ 0 °F", "label": "Freezer" },
+            { "value": "≥ 135 °F", "label": "Hot holding" },
+            { "value": "165 °F", "label": "Reheat" }
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "warning",
+          "label": "Danger zone: 41 °F – 135 °F",
+          "text": "Bacteria grow fast between these temperatures. Food can sit out for a **maximum of 4 hours** total, then it is thrown out. Cool cooked food from 135 °F to 70 °F within 2 hours, then to 41 °F within the next 4 hours."
+        },
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "steps",
+                "heading": "Handwashing",
+                "hint": "20 seconds",
+                "items": [
+                  "Warm water, wet hands.",
+                  "Soap. Scrub hands, between fingers and under nails for **20 seconds**.",
+                  "Rinse well.",
+                  "Dry with a paper towel. Turn off the tap with the towel."
+                ]
+              },
+              {
+                "type": "list",
+                "heading": "Wash your hands after",
+                "items": [
+                  "Restroom, eating, drinking, phone, touching hair or face.",
+                  "Taking out trash or handling cash.",
+                  "Touching raw eggs.",
+                  "Before putting on new gloves."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "table",
+                "heading": "Sanitizer",
+                "rows": [
+                  ["Type", "Quat (as used in store)"],
+                  ["Strength", "**200–400 ppm** (test strip)"],
+                  ["Change", "Every **4 hours** or when dirty"],
+                  ["Wiping cloths", "Kept **in** the bucket, not on the counter"]
+                ]
+              },
+              {
+                "type": "table",
+                "heading": "Allergens on our menu",
+                "headers": ["Allergen", "Where"],
+                "rows": [
+                  ["Milk", "Milk drinks, cream cheese, yogurt, cheese"],
+                  ["Peanut / Tree nuts", "Peanut butter, almond milk, granola"],
+                  ["Wheat", "Bread, bagels, tortillas"],
+                  ["Egg", "Burrito"],
+                  ["Fish", "Smoked salmon"],
+                  ["Sesame", "Everything seasoning"],
+                  ["Soy", "Soy milk"]
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Labels & Storage",
+      "subtitle": "Everything has a label and everything has a place.",
+      "blocks": [
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "table",
+                "heading": "Every label shows",
+                "rows": [
+                  ["Item", "What it is (\"Sliced strawberries\")"],
+                  ["Made", "Date and time it was prepped or opened"],
+                  ["Use by", "Date it must be used or thrown out"],
+                  ["By", "Your initials"]
+                ]
+              },
+              {
+                "type": "steps",
+                "heading": "FIFO: first in, first out",
+                "items": [
+                  "New deliveries and new prep go **behind** or **under** the old.",
+                  "Always use the item with the **closest date first**.",
+                  "Check dates every opening and closing.",
+                  "Expired? Throw out and write it on the waste log."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "table",
+                "heading": "Fridge: top to bottom",
+                "headers": ["Shelf", "What goes there"],
+                "rows": [
+                  ["Top", "Ready-to-eat: prepped fruit, avocado mix, cold brew"],
+                  ["Middle", "Dairy: milk, yogurt, cream cheese, cheese"],
+                  ["Lower", "Smoked salmon, cooked bacon"],
+                  ["Bottom", "Raw eggs (never above ready-to-eat food)"]
+                ]
+              },
+              {
+                "type": "list",
+                "heading": "Storage rules",
+                "items": [
+                  "Everything **6 inches off the floor**.",
+                  "Covered, labeled containers only. No open cans or bags.",
+                  "Chemicals stored **below and away** from food.",
+                  "Every shelf and bin has a label. Put things back where they live."
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Deliveries & Inventory",
+      "subtitle": "Check it before you sign for it. Count it before you order it.",
+      "blocks": [
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "steps",
+                "heading": "Receiving a delivery",
+                "items": [
+                  "Check the items and counts against the invoice.",
+                  "**Temp cold items**: must be 41 °F or below. Frozen must be frozen solid.",
+                  "Check dates and packaging. Reject anything damaged, leaking or expired.",
+                  "Write any problem on the invoice before signing. Tell the lead.",
+                  "Put away **frozen first, then cold, then dry**. FIFO: new behind old.",
+                  "Leave the invoice in the office folder."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "steps",
+                "heading": "Weekly count & order",
+                "items": [
+                  "Count every item on the inventory sheet, same day each week.",
+                  "Compare the count with the **par** (the amount we should have).",
+                  "Order the difference, plus extra for holidays or events.",
+                  "Lead checks the order before it is sent."
+                ]
+              },
+              {
+                "type": "callout",
+                "kind": "tip",
+                "label": "Running low mid-shift?",
+                "text": "Write it on the **86 / low board** right away and tell the lead. Do not wait for the count."
+              }
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "heading": "Inventory sheet",
+          "headers": ["Item", "Unit", "Par", "On hand", "Order"],
+          "rows": [
+            ["Espresso beans", "5 lb bag", "", "", ""],
+            ["Drip coffee beans", "5 lb bag", "", "", ""],
+            ["Whole milk", "gallon", "", "", ""],
+            ["Oat milk", "carton", "", "", ""],
+            ["Almond milk", "carton", "", "", ""],
+            ["Açaí packs", "case", "", "", ""],
+            ["Avocados", "case", "", "", ""],
+            ["Sourdough", "loaf", "", "", ""],
+            ["Bagels", "dozen", "", "", ""],
+            ["Granola", "bag", "", "", ""],
+            ["12 oz cups / lids", "sleeve", "", "", ""],
+            ["16 oz cups / lids", "sleeve", "", "", ""],
+            ["", "", "", "", ""],
+            ["", "", "", "", ""]
+          ]
+        }
+      ]
+    }
+  ]
+}
