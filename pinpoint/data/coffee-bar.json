@@ -16,10 +16,22 @@
           "type": "stats",
           "heading": "The house double shot",
           "items": [
-            { "value": "18 g", "label": "Dose in" },
-            { "value": "36 g", "label": "Yield out (~2 oz)" },
-            { "value": "25–30 s", "label": "Shot time" },
-            { "value": "1 : 2", "label": "Brew ratio" }
+            {
+              "value": "18 g",
+              "label": "Dose in"
+            },
+            {
+              "value": "36 g",
+              "label": "Yield out"
+            },
+            {
+              "value": "25–30 s",
+              "label": "Shot time"
+            },
+            {
+              "value": "1 : 2",
+              "label": "Brew ratio"
+            }
           ]
         },
         {
@@ -32,12 +44,17 @@
                 "items": [
                   "Remove the portafilter, knock out the old puck, wipe the basket dry.",
                   "**Purge** the group head for 2 seconds.",
-                  "Grind **18 g** into the basket. Check it on the scale.",
+                  "Grind the **dose for your basket** (18 g basket = 18 g). Check it on the scale.",
                   "Distribute evenly, then **tamp level** with firm, even pressure.",
                   "Wipe grounds off the rim, lock in and **start the shot right away**.",
-                  "Watch the time and the scale: stop at **36 g**.",
-                  "Use the shot within **10 seconds**. Shots left sitting go in the sink."
+                  "Watch the time and the scale: stop at **36 g**."
                 ]
+              },
+              {
+                "type": "callout",
+                "kind": "tip",
+                "label": "Dose in = basket size",
+                "text": "Basket sizes vary from machine to machine. Always dose to the size of the basket in **your store's** machine, and keep the **1 : 2** ratio (yield = dose × 2)."
               }
             ],
             [
@@ -45,12 +62,27 @@
                 "type": "table",
                 "heading": "Dialing in",
                 "hint": "change one thing at a time",
-                "headers": ["If the shot is…", "Then…"],
+                "headers": [
+                  "If the shot is…",
+                  "Then…"
+                ],
                 "rows": [
-                  ["Under 25 s / sour / thin", "Grind **finer**"],
-                  ["Over 30 s / bitter / dry", "Grind **coarser**"],
-                  ["Channeling / spurting", "Re-distribute and re-tamp level"],
-                  ["Uneven between spouts", "Check the tamp is level"]
+                  [
+                    "Under 25 s / sour / thin",
+                    "Grind **finer**"
+                  ],
+                  [
+                    "Over 30 s / bitter / dry",
+                    "Grind **coarser**"
+                  ],
+                  [
+                    "Channeling / spurting",
+                    "Re-distribute and re-tamp level"
+                  ],
+                  [
+                    "Uneven between spouts",
+                    "Check the tamp is level"
+                  ]
                 ]
               },
               {
@@ -79,23 +111,53 @@
               {
                 "type": "table",
                 "heading": "Targets",
-                "headers": ["Milk", "Steam to"],
+                "headers": [
+                  "Milk",
+                  "Steam to"
+                ],
                 "rows": [
-                  ["Whole / 2% / nonfat", "**140–155 °F**"],
-                  ["Oat / almond / soy", "**130–140 °F** (burns above)"],
-                  ["Kids temp", "**120 °F**"],
-                  ["Extra hot (on request)", "**165 °F** max"]
+                  [
+                    "Whole / 2% / nonfat",
+                    "**140–155 °F**"
+                  ],
+                  [
+                    "Oat / almond / soy",
+                    "**130–140 °F** (burns above)"
+                  ],
+                  [
+                    "Kids temp",
+                    "**120 °F**"
+                  ],
+                  [
+                    "Extra hot (on request)",
+                    "**165 °F** max"
+                  ]
                 ]
               },
               {
                 "type": "table",
                 "heading": "Foam by drink",
-                "headers": ["Drink", "Foam"],
+                "headers": [
+                  "Drink",
+                  "Foam"
+                ],
                 "rows": [
-                  ["Latte", "Thin, glossy microfoam (~¼ in)"],
-                  ["Flat white / Cortado", "Very thin, silky"],
-                  ["Cappuccino", "Thick, airy (~½ in or more)"],
-                  ["Chai / Matcha latte", "Same as latte"]
+                  [
+                    "Latte",
+                    "Thin, glossy microfoam (~¼ in)"
+                  ],
+                  [
+                    "Flat white / Cortado",
+                    "Very thin, silky"
+                  ],
+                  [
+                    "Cappuccino",
+                    "Thick, airy (~½ in or more)"
+                  ],
+                  [
+                    "Chai / Matcha latte",
+                    "Same as latte"
+                  ]
                 ]
               }
             ],
@@ -133,87 +195,301 @@
       "blocks": [
         {
           "type": "table",
-          "heading": "Syrup and sauce pumps",
+          "heading": "Sweetener portions",
           "hint": "1 pump = ¼ oz",
-          "headers": ["Drink", "12 oz", "16 oz"],
+          "headers": [
+            "Drink",
+            "12 oz",
+            "16 oz"
+          ],
           "rows": [
-            ["Flavored latte (syrup)", "3 pumps", "4 pumps"],
-            ["Mocha (chocolate sauce)", "3 pumps", "4 pumps"],
-            ["Extra flavor (on request)", "+1 pump", "+1 pump"]
+            [
+              "Flavored latte (syrup)",
+              "2 pumps",
+              "3 pumps"
+            ],
+            [
+              "Mocha / White Mocha / Mexican Mocha (powder)",
+              "¾ scoop",
+              "1 full flat scoop"
+            ],
+            [
+              "Extra flavor (on request)",
+              "+1 pump",
+              "+1 pump"
+            ]
           ]
         },
         {
           "type": "recipes",
-          "sizes": ["12 oz", "16 oz"],
+          "sizes": [
+            "12 oz",
+            "16 oz"
+          ],
           "items": [
             {
               "name": "Espresso",
               "tag": "Demitasse",
-              "build": [["House double shot", "2 oz"]],
-              "steps": ["Pull the shot straight into a warm demitasse cup.", "Serve with a saucer and a small spoon."],
+              "build": [
+                [
+                  "House double shot",
+                  "2 oz"
+                ]
+              ],
+              "steps": [
+                "Pull the shot straight into a warm demitasse cup.",
+                "Serve with a saucer and a small spoon."
+              ],
               "finish": "Crema intact, served immediately."
             },
             {
               "name": "Americano",
-              "build": [["Double shot", ["2 oz", "2 oz"]], ["Hot water", ["to ½ in below rim", "to ½ in below rim"]]],
-              "steps": ["Fill the cup with hot water first.", "Pull the shot on top of the water.", "Lid if to-go."],
+              "build": [
+                [
+                  "Double shot",
+                  [
+                    "2 oz",
+                    "2 oz"
+                  ]
+                ],
+                [
+                  "Hot water",
+                  [
+                    "to ½ in below rim",
+                    "to ½ in below rim"
+                  ]
+                ]
+              ],
+              "steps": [
+                "Fill the cup with hot water first.",
+                "Pull the shot on top of the water.",
+                "Lid if to-go."
+              ],
               "finish": "Water first keeps the crema on top."
             },
             {
               "name": "Cortado",
               "tag": "4.5 oz glass",
-              "build": [["Double shot", "2 oz"], ["Steamed milk, thin foam", "2 oz"]],
-              "steps": ["Pull the shot into the glass.", "Steam milk with very little foam.", "Pour gently to equal parts."],
+              "build": [
+                [
+                  "Double shot",
+                  "2 oz"
+                ],
+                [
+                  "Steamed milk, thin foam",
+                  "2 oz"
+                ]
+              ],
+              "steps": [
+                "Pull the shot into the glass.",
+                "Steam milk with very little foam.",
+                "Pour gently to equal parts."
+              ],
               "finish": "Small heart or dot on top.",
               "allergens": "Milk"
             },
             {
               "name": "Cappuccino",
-              "build": [["Double shot", ["2 oz", "2 oz"]], ["Steamed milk + thick foam", ["to fill", "to fill"]]],
-              "steps": ["Pull the shot into the cup.", "Steam milk with **lots of foam**.", "Pour so the cup is about half milk, half foam."],
+              "build": [
+                [
+                  "Double shot",
+                  [
+                    "2 oz",
+                    "2 oz"
+                  ]
+                ],
+                [
+                  "Steamed milk + thick foam",
+                  [
+                    "to fill",
+                    "to fill"
+                  ]
+                ]
+              ],
+              "steps": [
+                "Pull the shot into the cup.",
+                "Steam milk with **lots of foam**.",
+                "Pour so the cup is about half milk, half foam."
+              ],
               "finish": "Cup feels light; tall dome of foam.",
               "allergens": "Milk"
             },
             {
               "name": "Latte",
-              "build": [["Double shot", ["2 oz", "2 oz"]], ["Steamed milk", ["~9 oz", "~13 oz"]]],
-              "steps": ["Pull the shot into the cup.", "Steam milk to latte texture.", "Pour, finishing with latte art."],
+              "build": [
+                [
+                  "Double shot",
+                  [
+                    "2 oz",
+                    "2 oz"
+                  ]
+                ],
+                [
+                  "Steamed milk",
+                  [
+                    "~9 oz",
+                    "~13 oz"
+                  ]
+                ]
+              ],
+              "steps": [
+                "Pull the shot into the cup.",
+                "Steam milk to latte texture.",
+                "Pour, finishing with latte art."
+              ],
               "finish": "Heart, tulip or rosetta. Centered.",
               "allergens": "Milk"
             },
             {
               "name": "Flavored Latte",
               "description": "Vanilla, caramel, hazelnut or any syrup on the board.",
-              "build": [["Syrup", ["3 pumps", "4 pumps"]], ["Double shot", ["2 oz", "2 oz"]], ["Steamed milk", ["~8 oz", "~12 oz"]]],
-              "steps": ["Pump syrup into the cup.", "Pull the shot on top and stir.", "Steam milk and pour with latte art."],
+              "build": [
+                [
+                  "Syrup",
+                  [
+                    "2 pumps",
+                    "3 pumps"
+                  ]
+                ],
+                [
+                  "Double shot",
+                  [
+                    "2 oz",
+                    "2 oz"
+                  ]
+                ],
+                [
+                  "Steamed milk",
+                  [
+                    "~8 oz",
+                    "~12 oz"
+                  ]
+                ]
+              ],
+              "steps": [
+                "Pump syrup into the cup.",
+                "Pull the shot on top and stir.",
+                "Steam milk and pour with latte art."
+              ],
               "finish": "Mark the flavor on the lid if to-go.",
               "allergens": "Milk"
             },
             {
-              "name": "Mocha",
-              "build": [["Chocolate sauce", ["3 pumps", "4 pumps"]], ["Double shot", ["2 oz", "2 oz"]], ["Steamed milk", ["~8 oz", "~12 oz"]]],
-              "steps": ["Pump sauce into the cup.", "Pull the shot on top and **stir until smooth**.", "Steam milk and pour."],
+              "name": "Mocha / White / Mexican",
+              "build": [
+                [
+                  "Mocha powder",
+                  [
+                    "¾ scoop",
+                    "1 full flat scoop"
+                  ]
+                ],
+                [
+                  "Double shot",
+                  [
+                    "2 oz",
+                    "2 oz"
+                  ]
+                ],
+                [
+                  "Steamed milk",
+                  [
+                    "~8 oz",
+                    "~12 oz"
+                  ]
+                ]
+              ],
+              "steps": [
+                "Add the powder to the cup.",
+                "Pull the shot on top and **stir until smooth**.",
+                "Steam milk and pour."
+              ],
               "finish": "Whipped cream only if requested.",
-              "allergens": "Milk"
+              "allergens": "Milk",
+              "description": "Same build for all three. Use the powder for the mocha ordered."
             },
             {
               "name": "Chai Latte",
-              "build": [["Chai concentrate", ["4 oz", "6 oz"]], ["Milk", ["4 oz", "6 oz"]]],
-              "steps": ["Pour chai and milk into the pitcher (1 : 1).", "Steam together to latte texture.", "Pour into the cup."],
+              "build": [
+                [
+                  "Chai powder",
+                  [
+                    "¾ scoop",
+                    "1 full flat scoop"
+                  ]
+                ],
+                [
+                  "Hot water",
+                  [
+                    "a splash",
+                    "a splash"
+                  ]
+                ],
+                [
+                  "Steamed milk",
+                  [
+                    "to fill",
+                    "to fill"
+                  ]
+                ]
+              ],
+              "steps": [
+                "Add the chai powder to the cup.",
+                "Add a splash of hot water and stir until the powder dissolves.",
+                "Steam milk and pour on top to fill the cup."
+              ],
               "finish": "Light dust of cinnamon.",
               "allergens": "Milk"
             },
             {
               "name": "Matcha Latte",
-              "build": [["Matcha powder", ["2 g (1 tsp)", "3 g (1½ tsp)"]], ["Hot water (175 °F)", ["1 oz", "1.5 oz"]], ["Steamed milk", ["~10 oz", "~14 oz"]]],
-              "steps": ["Sift matcha into the cup.", "Add hot water and **whisk until no lumps**.", "Steam milk and pour on top."],
+              "build": [
+                [
+                  "Matcha powder",
+                  [
+                    "4.5 g",
+                    "4.5 g"
+                  ]
+                ],
+                [
+                  "Hot water, 170 °F (75 °C)",
+                  [
+                    "45 ml",
+                    "45 ml"
+                  ]
+                ],
+                [
+                  "Steamed milk",
+                  [
+                    "to fill",
+                    "to fill"
+                  ]
+                ]
+              ],
+              "steps": [
+                "Sift matcha into the cup.",
+                "Add hot water and **whisk until no lumps**.",
+                "Steam milk and pour on top."
+              ],
               "finish": "Smooth, bright green, no clumps.",
-              "allergens": "Milk"
+              "allergens": "Milk",
+              "description": "Some stores use pre-batched matcha. ✓ Check your store's batch recipe."
             },
             {
               "name": "Drip Coffee",
-              "build": [["Fresh brewed coffee", ["12 oz", "16 oz"]]],
-              "steps": ["Check the brew time on the airpot label.", "Pour, leaving room for cream if asked."],
+              "build": [
+                [
+                  "Fresh brewed coffee",
+                  [
+                    "12 oz",
+                    "16 oz"
+                  ]
+                ]
+              ],
+              "steps": [
+                "Check the brew time on the airpot label.",
+                "Pour, leaving room for cream if asked."
+              ],
               "finish": "Brewed coffee is good for **30 minutes**. After that, dump and brew fresh."
             }
           ]
@@ -227,48 +503,229 @@
       "blocks": [
         {
           "type": "recipes",
-          "sizes": ["12 oz", "16 oz"],
+          "sizes": [
+            "12 oz",
+            "16 oz"
+          ],
           "items": [
             {
               "name": "Cold Brew",
-              "build": [["Ice", ["to the top", "to the top"]], ["Cold brew concentrate", ["4 oz", "6 oz"]], ["Cold water", ["4 oz", "6 oz"]]],
-              "steps": ["Fill the cup with ice.", "Add concentrate, then water (1 : 1).", "Leave room for milk if asked."],
+              "build": [
+                [
+                  "Ice",
+                  [
+                    "to the top",
+                    "to the top"
+                  ]
+                ],
+                [
+                  "Cold brew concentrate",
+                  [
+                    "4 oz",
+                    "6 oz"
+                  ]
+                ],
+                [
+                  "Cold water",
+                  [
+                    "4 oz",
+                    "6 oz"
+                  ]
+                ]
+              ],
+              "steps": [
+                "Fill the cup with ice.",
+                "Add concentrate, then water (1 : 1).",
+                "Leave room for milk if asked."
+              ],
               "finish": "Lid and straw."
             },
             {
               "name": "Iced Americano",
-              "build": [["Ice", ["to the top", "to the top"]], ["Cold water", ["~6 oz", "~9 oz"]], ["Double shot", ["2 oz", "2 oz"]]],
-              "steps": ["Fill the cup with ice.", "Add cold water.", "Pour the shot on top."],
+              "build": [
+                [
+                  "Ice",
+                  [
+                    "to the top",
+                    "to the top"
+                  ]
+                ],
+                [
+                  "Cold water",
+                  [
+                    "~6 oz",
+                    "~9 oz"
+                  ]
+                ],
+                [
+                  "Double shot",
+                  [
+                    "2 oz",
+                    "2 oz"
+                  ]
+                ]
+              ],
+              "steps": [
+                "Fill the cup with ice.",
+                "Add cold water.",
+                "Pour the shot on top."
+              ],
               "finish": "Lid and straw."
             },
             {
               "name": "Iced Latte",
-              "description": "For flavored iced lattes, add syrup first (3 / 4 pumps) and stir with the shot.",
-              "build": [["Double shot", ["2 oz", "2 oz"]], ["Ice", ["to the top", "to the top"]], ["Cold milk", ["~6 oz", "~9 oz"]]],
-              "steps": ["Pull the shot (and syrup, if any) into a small pitcher.", "Fill the cup with ice and pour milk.", "Pour the shot over the top."],
+              "description": "For flavored iced lattes, add syrup first (2 / 3 pumps) and stir with the shot.",
+              "build": [
+                [
+                  "Double shot",
+                  [
+                    "2 oz",
+                    "2 oz"
+                  ]
+                ],
+                [
+                  "Ice",
+                  [
+                    "to the top",
+                    "to the top"
+                  ]
+                ],
+                [
+                  "Cold milk",
+                  [
+                    "~6 oz",
+                    "~9 oz"
+                  ]
+                ]
+              ],
+              "steps": [
+                "Pull the shot (and syrup, if any) into a small pitcher.",
+                "Fill the cup with ice and pour milk.",
+                "Pour the shot over the top."
+              ],
               "finish": "Shot floats on top for a layered look.",
               "allergens": "Milk"
             },
             {
-              "name": "Iced Mocha",
-              "build": [["Chocolate sauce", ["3 pumps", "4 pumps"]], ["Double shot", ["2 oz", "2 oz"]], ["Ice", ["to the top", "to the top"]], ["Cold milk", ["~6 oz", "~9 oz"]]],
-              "steps": ["Stir sauce and hot shot together until smooth.", "Fill the cup with ice and milk.", "Pour the chocolate shot on top. Stir."],
+              "name": "Iced Mocha / White / Mexican",
+              "build": [
+                [
+                  "Mocha powder",
+                  [
+                    "¾ scoop",
+                    "1 full flat scoop"
+                  ]
+                ],
+                [
+                  "Double shot",
+                  [
+                    "2 oz",
+                    "2 oz"
+                  ]
+                ],
+                [
+                  "Ice",
+                  [
+                    "to the top",
+                    "to the top"
+                  ]
+                ],
+                [
+                  "Cold milk",
+                  [
+                    "~6 oz",
+                    "~9 oz"
+                  ]
+                ]
+              ],
+              "steps": [
+                "Stir the powder and hot shot together until smooth.",
+                "Fill the cup with ice and milk.",
+                "Pour the chocolate shot on top. Stir."
+              ],
               "finish": "Lid and straw.",
               "allergens": "Milk"
             },
             {
               "name": "Iced Chai",
-              "build": [["Ice", ["to the top", "to the top"]], ["Chai concentrate", ["4 oz", "6 oz"]], ["Cold milk", ["4 oz", "6 oz"]]],
-              "steps": ["Fill the cup with ice.", "Pour chai, then milk.", "Stir."],
+              "build": [
+                [
+                  "Chai powder",
+                  [
+                    "¾ scoop",
+                    "1 full flat scoop"
+                  ]
+                ],
+                [
+                  "Hot water",
+                  [
+                    "a splash",
+                    "a splash"
+                  ]
+                ],
+                [
+                  "Ice",
+                  [
+                    "to the top",
+                    "to the top"
+                  ]
+                ],
+                [
+                  "Cold milk",
+                  [
+                    "to fill",
+                    "to fill"
+                  ]
+                ]
+              ],
+              "steps": [
+                "Stir the chai powder with a splash of hot water until dissolved.",
+                "Fill the cup with ice and pour the chai over.",
+                "Top with cold milk and stir."
+              ],
               "finish": "Lid and straw.",
               "allergens": "Milk"
             },
             {
               "name": "Iced Matcha Latte",
-              "build": [["Matcha powder", ["2 g", "3 g"]], ["Water (175 °F)", ["1 oz", "1.5 oz"]], ["Ice", ["to the top", "to the top"]], ["Cold milk", ["~7 oz", "~10 oz"]]],
-              "steps": ["Whisk matcha and water until smooth.", "Fill the cup with ice and milk.", "Pour matcha on top."],
+              "build": [
+                [
+                  "Matcha powder",
+                  [
+                    "4.5 g",
+                    "4.5 g"
+                  ]
+                ],
+                [
+                  "Hot water, 170 °F (75 °C)",
+                  [
+                    "45 ml",
+                    "45 ml"
+                  ]
+                ],
+                [
+                  "Ice",
+                  [
+                    "to the top",
+                    "to the top"
+                  ]
+                ],
+                [
+                  "Cold milk",
+                  [
+                    "to fill",
+                    "to fill"
+                  ]
+                ]
+              ],
+              "steps": [
+                "Whisk matcha and water until smooth.",
+                "Fill the cup with ice and milk.",
+                "Pour matcha on top."
+              ],
               "finish": "Green layer on top of the milk.",
-              "allergens": "Milk"
+              "allergens": "Milk",
+              "description": "Some stores use pre-batched matcha. ✓ Check your store's batch recipe."
             }
           ]
         },
@@ -294,13 +751,27 @@
               {
                 "type": "table",
                 "heading": "Holding times",
-                "headers": ["Item", "Good for"],
+                "headers": [
+                  "Item",
+                  "Good for"
+                ],
                 "rows": [
-                  ["Cold brew concentrate", "**7 days** refrigerated"],
-                  ["Brewed drip coffee", "**30 min** in the airpot"],
-                  ["Chai concentrate (opened)", "Per carton, max **7 days**"],
-                  ["Milk (opened)", "Per date, max **5 days**"],
-                  ["Espresso shot", "**10 seconds**"]
+                  [
+                    "Cold brew concentrate",
+                    "**7 days** refrigerated"
+                  ],
+                  [
+                    "Brewed drip coffee",
+                    "**30 min** in the airpot"
+                  ],
+                  [
+                    "Milk (opened)",
+                    "Per date, max **5 days**"
+                  ],
+                  [
+                    "Espresso shot",
+                    "**10 seconds**"
+                  ]
                 ]
               }
             ]
