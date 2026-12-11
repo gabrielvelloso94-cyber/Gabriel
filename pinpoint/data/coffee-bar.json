@@ -21,7 +21,7 @@
               "label": "Dose in"
             },
             {
-              "value": "36 g",
+              "value": "2 oz",
               "label": "Yield out"
             },
             {
@@ -47,14 +47,14 @@
                   "Grind the **dose for your basket** (18 g basket = 18 g). Check it on the scale.",
                   "Distribute evenly, then **tamp level** with firm, even pressure.",
                   "Wipe grounds off the rim, lock in and **start the shot right away**.",
-                  "Watch the time and the scale: stop at **36 g**."
+                  "Watch the time and stop the shot at **2 oz**."
                 ]
               },
               {
                 "type": "callout",
                 "kind": "tip",
                 "label": "Dose in = basket size",
-                "text": "Basket sizes vary from machine to machine. Always dose to the size of the basket in **your store's** machine, and keep the **1 : 2** ratio (yield = dose × 2)."
+                "text": "Basket sizes vary from machine to machine. Always dose to the size of the basket in **your store's** machine. The yield is always **2 oz**. **Decaf** follows the same dose, yield and time."
               }
             ],
             [
@@ -183,6 +183,17 @@
                   "Re-steam milk. Use fresh milk for every drink.",
                   "Leave milk on the wand. Wipe and purge every single time."
                 ]
+              },
+              {
+                "type": "callout",
+                "kind": "warning",
+                "label": "Milk swaps change allergens",
+                "items": [
+                  "**Almond** milk = tree nut.",
+                  "**Oat** milk may contain gluten.",
+                  "Mocha / white mocha powders may contain milk or soy. Check the label.",
+                  "Guest says allergy? Tell the lead, use a clean pitcher."
+                ]
               }
             ]
           ]
@@ -217,6 +228,32 @@
               "Extra flavor (on request)",
               "+1 pump",
               "+1 pump"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "heading": "Modifiers",
+          "headers": [
+            "Modifier",
+            "How"
+          ],
+          "rows": [
+            [
+              "Decaf",
+              "Same as house espresso: same dose, **2 oz** yield, 25–30 s"
+            ],
+            [
+              "Syrups",
+              "Vanilla · Caramel · Hazelnut · Lavender · Sugar Free Vanilla · Simple Syrup"
+            ],
+            [
+              "Milk",
+              "Whole · 2% · Nonfat · Oat · Almond"
+            ],
+            [
+              "Extra hot / Kids temp",
+              "165 °F max / 120 °F"
             ]
           ]
         },
@@ -324,7 +361,7 @@
                 ],
                 [
                   "Steamed milk, very thin foam",
-                  "~6 oz"
+                  "to fill"
                 ]
               ],
               "steps": [
@@ -348,8 +385,8 @@
                 [
                   "Steamed milk",
                   [
-                    "~9 oz",
-                    "~13 oz"
+                    "to fill",
+                    "to fill"
                   ]
                 ]
               ],
@@ -363,7 +400,7 @@
             },
             {
               "name": "Flavored Latte",
-              "description": "Vanilla, caramel, hazelnut or any syrup on the board.",
+              "description": "Any of the house syrups: Vanilla, Caramel, Hazelnut, Lavender, Sugar Free Vanilla or Simple Syrup.",
               "build": [
                 [
                   "Syrup",
@@ -382,8 +419,8 @@
                 [
                   "Steamed milk",
                   [
-                    "~8 oz",
-                    "~12 oz"
+                    "to fill",
+                    "to fill"
                   ]
                 ]
               ],
@@ -415,8 +452,8 @@
                 [
                   "Steamed milk",
                   [
-                    "~8 oz",
-                    "~12 oz"
+                    "to fill",
+                    "to fill"
                   ]
                 ]
               ],
@@ -428,6 +465,40 @@
               "finish": "Whipped cream only if requested.",
               "allergens": "Milk",
               "description": "Same build for all three. Use the powder for the mocha ordered."
+            },
+            {
+              "name": "Hot Chocolate",
+              "description": "Same build as the Mocha, without the espresso.",
+              "build": [
+                [
+                  "Mocha powder",
+                  [
+                    "¾ scoop",
+                    "1 full flat scoop"
+                  ]
+                ],
+                [
+                  "Hot water",
+                  [
+                    "a splash",
+                    "a splash"
+                  ]
+                ],
+                [
+                  "Steamed milk",
+                  [
+                    "to fill",
+                    "to fill"
+                  ]
+                ]
+              ],
+              "steps": [
+                "Add the powder to the cup.",
+                "Add a splash of hot water and **stir until smooth**.",
+                "Steam milk and pour on top to fill the cup. For kids, steam to **120 °F**."
+              ],
+              "finish": "Whipped cream only if requested.",
+              "allergens": "Milk"
             },
             {
               "name": "Chai Latte / Dirty Chai",

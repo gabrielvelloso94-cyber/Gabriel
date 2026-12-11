@@ -44,10 +44,11 @@ when the block has `sizes`), `steps`, `finish`, `allergens`. Text supports `**bo
 ## Status
 
 - **Coffee Bar Standards — reviewed and confirmed by the team (Dec 2026).** House rules now in
-  it: dose follows the store's basket size (1 : 2 ratio); 12 oz = 2 pumps / 16 oz = 3 pumps of
+  it: dose follows the store's basket size, yield always 2 oz, decaf same recipe; 12 oz = 2 pumps / 16 oz = 3 pumps of
   syrup; mocha (regular / white / Mexican) and chai are powders, ¾ scoop (12 oz) / 1 full flat
   scoop (16 oz); matcha 4.5 g to 45 ml water at 170 °F (75 °C), some stores pre-batch; no soy
-  milk; Flat White 8 oz only; London Fog with 1 Earl Grey bag; dirty chai = 1–2 shots on
+  milk; house syrups Vanilla, Caramel, Hazelnut, Lavender, Sugar Free Vanilla, Simple Syrup;
+  Hot Chocolate = mocha build without espresso; steamed milk always "to fill"; Flat White 8 oz only; London Fog with 1 Earl Grey bag; dirty chai = 1–2 shots on
   request; drip coffee batch 4.5 oz (L) / 2.25 oz (S); iced drinks 16 oz only, cup 75% ice;
   cold brew comes in kegs, on tap. No holding-time rules on the bar.
 - **Food, Açaí & Smoothies** and **Operations & Organization** — still standard reference
