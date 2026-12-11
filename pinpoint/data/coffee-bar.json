@@ -743,20 +743,6 @@
               "allergens": "Milk"
             }
           ]
-        },
-        {
-          "type": "table",
-          "heading": "Holding times",
-          "headers": [
-            "Item",
-            "Good for"
-          ],
-          "rows": [
-            [
-              "Milk (opened)",
-              "Per date, max **5 days**"
-            ]
-          ]
         }
       ]
     },
