@@ -712,7 +712,7 @@
               "allergens": "Milk"
             },
             {
-              "name": "Iced Chai",
+              "name": "Iced Chai / Dirty Chai",
               "build": [
                 [
                   "Chai powder",
@@ -726,6 +726,13 @@
                   [
                     "a splash",
                     "a splash"
+                  ]
+                ],
+                [
+                  "Espresso (dirty chai only)",
+                  [
+                    "1–2 shots",
+                    "1–2 shots"
                   ]
                 ],
                 [
@@ -745,11 +752,13 @@
               ],
               "steps": [
                 "Stir the chai powder with a splash of hot water until dissolved.",
+                "**Dirty chai (on request):** pull 1 or 2 espresso shots into the chai and stir.",
                 "Fill the cup with ice and pour the chai over.",
                 "Top with cold milk and stir."
               ],
               "finish": "Lid and straw.",
-              "allergens": "Milk"
+              "allergens": "Milk",
+              "description": "Dirty chai = the same iced chai with 1 or 2 espresso shots, when the guest asks."
             },
             {
               "name": "Iced Matcha Latte",
