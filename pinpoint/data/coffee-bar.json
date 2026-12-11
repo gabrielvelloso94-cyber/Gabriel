@@ -563,45 +563,31 @@
     },
     {
       "title": "Iced & Cold",
-      "subtitle": "Same recipes over ice. Ice goes in first, always to the same line.",
+      "subtitle": "Iced drinks are served in 16 oz cups only. Every drink starts with the cup 75% full of ice.",
       "photo": "tumbler.jpg",
       "blocks": [
         {
           "type": "recipes",
           "sizes": [
-            "12 oz",
             "16 oz"
           ],
           "items": [
             {
               "name": "Cold Brew",
+              "description": "Cold brew comes ready to serve in kegs, on tap.",
               "build": [
                 [
                   "Ice",
-                  [
-                    "to the top",
-                    "to the top"
-                  ]
+                  "75% of the cup"
                 ],
                 [
-                  "Cold brew concentrate",
-                  [
-                    "4 oz",
-                    "6 oz"
-                  ]
-                ],
-                [
-                  "Cold water",
-                  [
-                    "4 oz",
-                    "6 oz"
-                  ]
+                  "Cold brew (tap)",
+                  "to fill"
                 ]
               ],
               "steps": [
-                "Fill the cup with ice.",
-                "Add concentrate, then water (1 : 1).",
-                "Leave room for milk if asked."
+                "Fill the cup **75% with ice**.",
+                "Pour cold brew from the tap to fill, leaving room for milk if asked."
               ],
               "finish": "Lid and straw."
             },
@@ -610,62 +596,49 @@
               "build": [
                 [
                   "Ice",
-                  [
-                    "to the top",
-                    "to the top"
-                  ]
-                ],
-                [
-                  "Cold water",
-                  [
-                    "~6 oz",
-                    "~9 oz"
-                  ]
+                  "75% of the cup"
                 ],
                 [
                   "Double shot",
-                  [
-                    "2 oz",
-                    "2 oz"
-                  ]
+                  "2 oz"
+                ],
+                [
+                  "Cold water",
+                  "to fill"
                 ]
               ],
               "steps": [
-                "Fill the cup with ice.",
-                "Add cold water.",
+                "Fill the cup **75% with ice**.",
+                "Add cold water, leaving room for the shot.",
                 "Pour the shot on top."
               ],
               "finish": "Lid and straw."
             },
             {
               "name": "Iced Latte",
-              "description": "For flavored iced lattes, add syrup first (2 / 3 pumps) and stir with the shot.",
+              "description": "For flavored iced lattes, add 3 pumps of syrup and stir it with the shot.",
               "build": [
                 [
-                  "Double shot",
-                  [
-                    "2 oz",
-                    "2 oz"
-                  ]
+                  "Ice",
+                  "75% of the cup"
                 ],
                 [
-                  "Ice",
-                  [
-                    "to the top",
-                    "to the top"
-                  ]
+                  "Double shot",
+                  "2 oz"
+                ],
+                [
+                  "Syrup (flavored only)",
+                  "3 pumps"
                 ],
                 [
                   "Cold milk",
-                  [
-                    "~6 oz",
-                    "~9 oz"
-                  ]
+                  "to fill"
                 ]
               ],
               "steps": [
-                "Pull the shot (and syrup, if any) into a small pitcher.",
-                "Fill the cup with ice and pour milk.",
+                "Fill the cup **75% with ice**.",
+                "Pour cold milk, leaving room for the shot.",
+                "Pull the shot (and syrup, if any) into a small pitcher and stir.",
                 "Pour the shot over the top."
               ],
               "finish": "Shot floats on top for a layered look.",
@@ -675,37 +648,26 @@
               "name": "Iced Mocha / White / Mexican",
               "build": [
                 [
+                  "Ice",
+                  "75% of the cup"
+                ],
+                [
                   "Mocha powder",
-                  [
-                    "¾ scoop",
-                    "1 full flat scoop"
-                  ]
+                  "1 full flat scoop"
                 ],
                 [
                   "Double shot",
-                  [
-                    "2 oz",
-                    "2 oz"
-                  ]
-                ],
-                [
-                  "Ice",
-                  [
-                    "to the top",
-                    "to the top"
-                  ]
+                  "2 oz"
                 ],
                 [
                   "Cold milk",
-                  [
-                    "~6 oz",
-                    "~9 oz"
-                  ]
+                  "to fill"
                 ]
               ],
               "steps": [
-                "Stir the powder and hot shot together until smooth.",
-                "Fill the cup with ice and milk.",
+                "Fill the cup **75% with ice**.",
+                "Stir the powder and the hot shot together in a small pitcher until smooth.",
+                "Pour cold milk into the cup, leaving room for the chocolate shot.",
                 "Pour the chocolate shot on top. Stir."
               ],
               "finish": "Lid and straw.",
@@ -713,133 +675,86 @@
             },
             {
               "name": "Iced Chai / Dirty Chai",
+              "description": "Dirty chai = the same iced chai with 1 or 2 espresso shots, when the guest asks.",
               "build": [
                 [
+                  "Ice",
+                  "75% of the cup"
+                ],
+                [
                   "Chai powder",
-                  [
-                    "¾ scoop",
-                    "1 full flat scoop"
-                  ]
+                  "1 full flat scoop"
                 ],
                 [
                   "Hot water",
-                  [
-                    "a splash",
-                    "a splash"
-                  ]
+                  "a splash"
                 ],
                 [
                   "Espresso (dirty chai only)",
-                  [
-                    "1–2 shots",
-                    "1–2 shots"
-                  ]
-                ],
-                [
-                  "Ice",
-                  [
-                    "to the top",
-                    "to the top"
-                  ]
+                  "1–2 shots"
                 ],
                 [
                   "Cold milk",
-                  [
-                    "to fill",
-                    "to fill"
-                  ]
+                  "to fill"
                 ]
               ],
               "steps": [
+                "Fill the cup **75% with ice**.",
                 "Stir the chai powder with a splash of hot water until dissolved.",
                 "**Dirty chai (on request):** pull 1 or 2 espresso shots into the chai and stir.",
-                "Fill the cup with ice and pour the chai over.",
-                "Top with cold milk and stir."
+                "Pour the chai over the ice, then top with cold milk and stir."
               ],
               "finish": "Lid and straw.",
-              "allergens": "Milk",
-              "description": "Dirty chai = the same iced chai with 1 or 2 espresso shots, when the guest asks."
+              "allergens": "Milk"
             },
             {
               "name": "Iced Matcha Latte",
+              "description": "Some stores use pre-batched matcha. ✓ Check your store's batch recipe.",
               "build": [
                 [
+                  "Ice",
+                  "75% of the cup"
+                ],
+                [
                   "Matcha powder",
-                  [
-                    "4.5 g",
-                    "4.5 g"
-                  ]
+                  "4.5 g"
                 ],
                 [
                   "Hot water, 170 °F (75 °C)",
-                  [
-                    "45 ml",
-                    "45 ml"
-                  ]
+                  "45 ml"
                 ],
                 [
-                  "Ice",
-                  [
-                    "to the top",
-                    "to the top"
-                  ]
+                  "Syrup (on request)",
+                  "3 pumps"
                 ],
                 [
                   "Cold milk",
-                  [
-                    "to fill",
-                    "to fill"
-                  ]
+                  "to fill"
                 ]
               ],
               "steps": [
-                "Whisk matcha and water until smooth.",
-                "Fill the cup with ice and milk.",
-                "Pour matcha on top."
+                "Fill the cup **75% with ice**.",
+                "Whisk matcha and hot water until smooth, no lumps.",
+                "**Syrup (on request):** add **3 pumps** of the guest's choice to the cup.",
+                "Pour cold milk, leaving room for the matcha.",
+                "Pour the matcha on top."
               ],
               "finish": "Green layer on top of the milk.",
-              "allergens": "Milk",
-              "description": "Some stores use pre-batched matcha. ✓ Check your store's batch recipe."
+              "allergens": "Milk"
             }
           ]
         },
         {
-          "type": "cols",
-          "columns": [
+          "type": "table",
+          "heading": "Holding times",
+          "headers": [
+            "Item",
+            "Good for"
+          ],
+          "rows": [
             [
-              {
-                "type": "steps",
-                "heading": "Cold brew batch",
-                "hint": "makes ~1 gallon of concentrate",
-                "items": [
-                  "Grind **2 lb** coffee on the **coarsest** setting.",
-                  "Put the grounds in the filter bag and add **1 gallon** cold filtered water.",
-                  "Push the bag down so all grounds are wet. Cover.",
-                  "Steep in the fridge **16–18 hours**.",
-                  "Remove the bag and let it drain. Do not squeeze.",
-                  "Bottle, **label** with date and initials, refrigerate."
-                ]
-              }
-            ],
-            [
-              {
-                "type": "table",
-                "heading": "Holding times",
-                "headers": [
-                  "Item",
-                  "Good for"
-                ],
-                "rows": [
-                  [
-                    "Cold brew concentrate",
-                    "**7 days** refrigerated"
-                  ],
-                  [
-                    "Milk (opened)",
-                    "Per date, max **5 days**"
-                  ]
-                ]
-              }
+              "Milk (opened)",
+              "Per date, max **5 days**"
             ]
           ]
         }
