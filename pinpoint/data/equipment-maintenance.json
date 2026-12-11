@@ -1,0 +1,513 @@
+{
+  "pdfName": "Pinpoint-Cafe-Equipment-Maintenance.pdf",
+  "eyebrow": "Operations Manual · 04",
+  "title": "Equipment Maintenance",
+  "footer": "Equipment Maintenance",
+  "edition": "Barista Team · Edition 1",
+  "coverPhoto": "espresso-latte-tray.jpg",
+  "intro": "Clean equipment makes better coffee and breaks down less. This manual covers the daily, weekly and periodic care of the coffee bar equipment, based on each manufacturer's own instructions. Do every task on its schedule, sign the log, and call the technician for anything marked as technician only.",
+  "chapters": [
+    {
+      "title": "At a Glance",
+      "subtitle": "Our coffee bar equipment and what each one needs, when.",
+      "blocks": [
+        {
+          "type": "table",
+          "heading": "Our equipment",
+          "headers": ["Equipment", "Model", "Used for"],
+          "rows": [
+            ["Espresso machine", "La Marzocco Linea Classic S EE, 2 groups", "Espresso, steam, hot water"],
+            ["Espresso grinder", "Mahlkönig E65S", "House espresso"],
+            ["Decaf grinder", "Fellow Opus Gen 2", "Decaf espresso, single dose"]
+          ]
+        },
+        {
+          "type": "table",
+          "heading": "Maintenance schedule",
+          "headers": ["When", "Linea Classic S", "Mahlkönig E65S", "Fellow Opus"],
+          "rows": [
+            ["Every use", "Purge and wipe steam wand", "Brush the outlet and fork", "Tap out the catch cup"],
+            ["Every 2–4 hours", "Water backflush, each group", "—", "—"],
+            ["Every night", "Detergent backflush · soak portafilters and baskets · clean drain tray", "Clean the bean hopper · brush outlet", "Brush chute · wipe outside and catch cup"],
+            ["Every 2–5 days", "—", "Grinder cleaner (Grindz)", "—"],
+            ["Twice a week", "Clean the drain well", "—", "—"],
+            ["Weekly", "Soak diffuser screens", "Wipe casing and drip tray", "Brush the burrs"],
+            ["Every 3 months", "Technician service", "—", "Grinder cleaner (Grindz)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "kind": "warning",
+          "label": "Safety first",
+          "items": [
+            "Water and steam in the espresso machine are **over 200 °F**. Burns happen instantly.",
+            "**Never remove a portafilter while the group is brewing.** Pressurized hot water and cleaner will spray out.",
+            "**Never spray or pour water** on the espresso machine or the grinders.",
+            "**Unplug** a grinder before cleaning it. Burrs are sharp."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Espresso Machine",
+      "subtitle": "La Marzocco Linea Classic S EE, 2 groups. Saturated groups, separate coffee and steam boilers.",
+      "photo": "espresso-latte-tray-close.jpg",
+      "blocks": [
+        {
+          "type": "stats",
+          "heading": "Normal readings",
+          "hint": "check the pressure gauge every opening",
+          "items": [
+            { "value": "1.2–1.5 bar", "label": "Steam boiler (upper scale)" },
+            { "value": "9 bar", "label": "Brew pressure while brewing (lower scale)" },
+            { "value": "20–35 min", "label": "Warm-up from cold" }
+          ]
+        },
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "steps",
+                "heading": "Opening",
+                "items": [
+                  "If the machine was off, turn it on and wait **20–35 minutes** to reach temperature and pressure.",
+                  "Check the gauge: steam **1.2–1.5 bar**, brew **9 bar** while a group is brewing.",
+                  "Lock in each portafilter and run water through each group for **45 seconds** to heat them.",
+                  "Purge each steam wand for a few seconds.",
+                  "Pull and taste the first shots before serving (see Coffee Bar Standards)."
+                ]
+              },
+              {
+                "type": "callout",
+                "kind": "tip",
+                "label": "Off or idle more than 8 hours?",
+                "items": [
+                  "Run water through each group for **2 minutes**.",
+                  "Open each steam wand for **1 minute** (careful, hot).",
+                  "Run at least **1 liter** from the hot water tap."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "steps",
+                "heading": "During the shift",
+                "items": [
+                  "**Steam wand, every use:** purge before steaming, then wipe with a damp cloth and purge again right after.",
+                  "Flush the group for 2 seconds before every shot to rinse off old grounds.",
+                  "**Every 2–4 hours:** backflush each group with **water only** (blind basket, no cleaner).",
+                  "Keep the drip tray grill clear of grounds."
+                ]
+              },
+              {
+                "type": "callout",
+                "kind": "warning",
+                "label": "Milk in the steam boiler",
+                "text": "If the wand is not purged, milk can be sucked back into the steam boiler as it cools. **Purge before and after every use.**"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "steps",
+                "heading": "Closing: detergent backflush",
+                "hint": "one group at a time",
+                "items": [
+                  "Put the **blind basket** in a portafilter.",
+                  "Add **½ tsp espresso machine cleaner** (e.g. Cafiza, follow the product's dose).",
+                  "Lock it into the group like you are pulling a shot.",
+                  "Brew for **10 seconds**, stop, wait for the pump to go quiet. Repeat **5 times**.",
+                  "Remove the portafilter, rinse the blind basket.",
+                  "Lock it back in and repeat the 10-second on/off cycle with **water only** until the water comes out clear.",
+                  "Run the group with no portafilter for a few seconds to rinse the screen.",
+                  "Repeat for the second group."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "steps",
+                "heading": "Closing: portafilters and baskets",
+                "items": [
+                  "Remove the spouts and baskets from the portafilters.",
+                  "Dissolve cleaner in about **½ liter of hot water** in a heat-safe container.",
+                  "Soak the baskets, spouts and **metal** part of the portafilters for **30 minutes**. Keep the handles out of the water.",
+                  "Rinse well with clean water and reassemble.",
+                  "Lock in and run hot water through each one. The first shot the next morning removes any cleaner taste."
+                ]
+              },
+              {
+                "type": "steps",
+                "heading": "Closing: drain and body",
+                "items": [
+                  "Remove the drip tray grill and the drain collector. Wash and dry.",
+                  "Wipe the steam wands and hot water tap.",
+                  "Wipe stainless steel with a soft cloth, following the grain. **No alcohol or solvents** on painted or printed parts."
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "steps",
+                "heading": "Weekly: diffuser screens",
+                "items": [
+                  "Machine on, groups not brewing. Let the group cool for a few minutes.",
+                  "Unscrew the **retainer screw** in the center of the screen and remove the screen.",
+                  "Soak the screens and screws in hot water with espresso cleaner.",
+                  "Brush the group head and gasket area clean.",
+                  "Rinse, reinstall the screen and screw. Flush the group."
+                ]
+              },
+              {
+                "type": "list",
+                "heading": "Twice a week: drain well",
+                "items": [
+                  "Remove the grill and the drain collector.",
+                  "Scoop leftover grounds out of the drain well with a tablespoon.",
+                  "Pour hot water through to check it drains freely."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "table",
+                "heading": "Technician only",
+                "hint": "La Marzocco preventive maintenance",
+                "headers": ["Every", "Work done"],
+                "rows": [
+                  ["3–4 months", "Replace group gaskets and diffuser screens · clean auto-fill probe · check brew pressure (9 bar), temperature, flow rate per group, vacuum breakers · test water hardness"],
+                  ["6 months", "Rebuild steam valves · replace portafilter baskets · inspect group valves and steam pressure switch"],
+                  ["Yearly", "Replace over-pressure valve · inspect contactor · drain the steam boiler"],
+                  ["Per filter label", "Change the water filter. Hard water ruins boilers."]
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "callout",
+                "kind": "warning",
+                "label": "Never",
+                "items": [
+                  "Remove a portafilter while the group is brewing.",
+                  "Backflush **both groups with detergent at the same time**. The foam can overflow the drain box.",
+                  "Remove the diffuser screen for backflushing. It stays on.",
+                  "Adjust the pump pressure, expansion valve or boiler settings. Technician only.",
+                  "Spray water on the machine or use abrasive pads."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "table",
+                "heading": "Troubleshooting",
+                "headers": ["If…", "Then…"],
+                "rows": [
+                  ["Water leaks around the portafilter while brewing", "Group gasket is worn. Clean the gasket area; if it keeps leaking, call the technician."],
+                  ["Brew gauge goes above 12 bar", "Stop and call the technician (expansion valve)."],
+                  ["Steam is weak", "Check the steam gauge (1.2–1.5 bar). If low, call the technician."],
+                  ["Drip tray overflows", "Clean the drain collector and drain well."],
+                  ["Shot runs too fast or too slow", "Grind issue, not the machine. Dial in the grinder."]
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Espresso Grinder",
+      "subtitle": "Mahlkönig E65S, house espresso. Flat burrs, grind by time.",
+      "blocks": [
+        {
+          "type": "stats",
+          "heading": "Key facts",
+          "items": [
+            { "value": "0 – 8", "label": "Grind scale (0 = finest)" },
+            { "value": "By time", "label": "Dose = grind time per recipe" },
+            { "value": "4 s on / 26 s off", "label": "Max duty cycle (110–127 V)" }
+          ]
+        },
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "steps",
+                "heading": "Changing the grind",
+                "items": [
+                  "Turn the **grinding degree lock** counterclockwise to open it.",
+                  "Move the slide: **lower number = finer**, higher = coarser.",
+                  "**Go finer only while the grinder is running.**",
+                  "To go finer, first move about **one step coarser**, then come down to the setting you want.",
+                  "Turn the lock clockwise to close it.",
+                  "Purge a little coffee, then pull and taste a shot."
+                ]
+              },
+              {
+                "type": "steps",
+                "heading": "Changing the dose (grind time)",
+                "items": [
+                  "Turn the controller to select the recipe (single, double…).",
+                  "Set the grind time in tenths of a second.",
+                  "Grind into the portafilter and **check the weight on the scale**. Adjust until the dose matches the basket."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "steps",
+                "heading": "Every night: bean hopper",
+                "hint": "removes coffee oils that affect taste",
+                "items": [
+                  "Close the hopper by pushing in the **sliding gate**.",
+                  "Grind until the grinder runs empty.",
+                  "Loosen the hopper **locking screw** with a flat screwdriver.",
+                  "Turn the hopper counterclockwise and lift it off. Move the beans to a clean container.",
+                  "Wipe the hopper inside and out with a damp cloth, then dry it.",
+                  "Check the **rubber ring** at the intake is flat. Refit the hopper, turn clockwise, tighten the screw.",
+                  "Pour the beans back and open the gate."
+                ]
+              },
+              {
+                "type": "list",
+                "heading": "Every night: outlet",
+                "items": [
+                  "Pull the outlet down and out. Brush the outlet opening with a **nylon brush**.",
+                  "Wipe the outlet with a damp cloth and dry it. Scratches make grounds stick.",
+                  "Brush the portafilter fork, start button and support."
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "steps",
+                "heading": "Every 2–5 days: grinder cleaner",
+                "hint": "Grindz tablets",
+                "items": [
+                  "Close the sliding gate. Set the grind to **8** (coarsest).",
+                  "Grind until the grinder runs empty.",
+                  "Remove the hopper (locking screw, turn counterclockwise).",
+                  "Pour the **grinder cleaner** straight into the burrs (amount per the cleaner's label).",
+                  "Refit the hopper. Put a bowl under the outlet.",
+                  "Hold the start button until all the cleaner is ground.",
+                  "Grind the **same amount of coffee** to clear any residue. Throw it out.",
+                  "Set the grind back to your espresso setting and re-dial."
+                ]
+              },
+              {
+                "type": "list",
+                "heading": "Weekly",
+                "items": [
+                  "Pull out the drip tray and wipe it and the casing with a damp cloth.",
+                  "Lift the grinder **by the body, with both hands**, and clean the counter underneath."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "kind": "warning",
+                "label": "Never",
+                "items": [
+                  "Use water jets, compressed air or soak the grinder.",
+                  "Use knives, metal pads or harsh cleaners.",
+                  "Lift the grinder by the hopper.",
+                  "Put the drip tray or hopper lid in the dishwasher."
+                ]
+              },
+              {
+                "type": "table",
+                "heading": "Troubleshooting",
+                "headers": ["If…", "Then…"],
+                "rows": [
+                  ["Hums but does not grind", "Open the lock, set the grind to **8**, run it to clear itself, then re-dial."],
+                  ["Display off, no grinding", "Check the plug, that the hopper is seated, and the overcurrent button (push it back in)."],
+                  ["Dose is inconsistent", "Clean the outlet. Run at **8** to clear packed coffee, then re-dial."],
+                  ["Can't grind fine enough", "Burrs are worn. Call the supplier."],
+                  ["Grounds miss the basket center", "Realign the outlet with the portafilter."]
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Decaf Grinder",
+      "subtitle": "Fellow Opus Gen 2. Conical burrs, single dose: weigh the beans for every shot.",
+      "blocks": [
+        {
+          "type": "stats",
+          "heading": "Key facts",
+          "items": [
+            { "value": "0 – 10", "label": "Grind knob (0 = finest), micro-steps" },
+            { "value": "45 s", "label": "Max per grind, then rest 60 s" },
+            { "value": "3 min", "label": "Max in any 10 min, or 30 min shutdown" }
+          ]
+        },
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "steps",
+                "heading": "Grinding a decaf shot",
+                "items": [
+                  "Weigh the **decaf beans** for the dose on the scale.",
+                  "Pour them into the load bin and **put the lid on**.",
+                  "Place the small **espresso catch cup** under the chute.",
+                  "Press the power button once. Opus **stops by itself** when the beans are ground.",
+                  "Put the portafilter on top of the catch cup, flip it over, tap, lift the cup.",
+                  "Tamp and pull the shot."
+                ]
+              },
+              {
+                "type": "callout",
+                "kind": "tip",
+                "label": "Good habits",
+                "items": [
+                  "Don't store beans in the Opus. Single dose only.",
+                  "Sour shot: grind a little finer. Bitter: a little coarser.",
+                  "In a rush, give it **60 seconds of rest** between grinds."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "steps",
+                "heading": "Weekly: brush the burrs",
+                "items": [
+                  "Run the empty grinder for **10 seconds**, then **unplug** it.",
+                  "Twist the load bin counterclockwise and lift it off.",
+                  "Grab the wire handle of the **outer burr**, twist counterclockwise and lift it out. Burrs are sharp.",
+                  "With the Opus brush, brush coffee dust off both burrs and out of the grind chamber. **No water on the burrs.**",
+                  "Put the outer burr back, twist to lock. Refit the load bin."
+                ]
+              },
+              {
+                "type": "list",
+                "heading": "Every night",
+                "items": [
+                  "Brush out the chute (never put fingers up the chute).",
+                  "Wipe the catch cups and the outside with a damp cloth, then dry."
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "steps",
+                "heading": "Every 3 months: grinder cleaner",
+                "hint": "at least",
+                "items": [
+                  "Grind until empty (10–20 s, until it auto-stops).",
+                  "Add **Grindz** tablets per the product's instructions.",
+                  "Turn the knob to the **coarsest** setting and press power.",
+                  "Grind all the tablets into the catch cup.",
+                  "Grind about **30 g of coffee** to clear any residue. Throw it out.",
+                  "Clean the catch cup. Set the knob back to your decaf setting."
+                ]
+              },
+              {
+                "type": "callout",
+                "kind": "warning",
+                "label": "Never",
+                "items": [
+                  "Put fingers in the grind chamber while plugged in.",
+                  "Wash the burrs or any part in water or the dishwasher.",
+                  "Open the base. No user-serviceable parts inside.",
+                  "Grind anything but roasted coffee or grinder tablets."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "table",
+                "heading": "Clearing a jam",
+                "headers": ["Jam", "What to do"],
+                "rows": [
+                  ["Minor", "Empty the catch cup. Turn the knob to **10**. Tap the side of the grinder firmly and shake. Press power and keep tapping for a few seconds."],
+                  ["Major (minor fix didn't work)", "**Unplug.** Remove the load bin and outer burr. Clear coffee and any stuck object from the chamber and burrs. Reassemble and run 5 seconds: it should spin quietly and evenly."],
+                  ["Still noisy or stuck", "Stop using it and contact Fellow support. Don't send it anywhere without talking to them first."]
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Maintenance Log",
+      "subtitle": "Initial every task when it is done. Keep this page on the bar clipboard.",
+      "blocks": [
+        {
+          "type": "checklist",
+          "groups": [
+            {
+              "label": "Every night",
+              "items": [
+                "Linea: detergent backflush, group 1",
+                "Linea: detergent backflush, group 2",
+                "Linea: soak portafilters and baskets",
+                "Linea: drain tray and collector",
+                "Linea: wipe wands and body",
+                "E65S: clean bean hopper",
+                "E65S: brush and wipe outlet",
+                "Opus: brush chute, wipe catch cups"
+              ]
+            },
+            {
+              "label": "Weekly / periodic",
+              "items": [
+                "Linea: soak diffuser screens (weekly)",
+                "Linea: clean drain well (2× week)",
+                "E65S: grinder cleaner (every 2–5 days)",
+                "E65S: wipe casing and drip tray (weekly)",
+                "Opus: brush the burrs (weekly)",
+                "Opus: grinder cleaner (every 3 months)",
+                "Water filter: check change date",
+                "Technician visit: check next date"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "heading": "Weekly & periodic sign-off",
+          "headers": ["Date", "Task", "Done by", "Notes"],
+          "rows": [["", "", "", ""], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""]]
+        },
+        {
+          "type": "table",
+          "heading": "Technician service record",
+          "headers": ["Date", "Equipment", "Technician / company", "Work done"],
+          "rows": [["", "", "", ""], ["", "", "", ""], ["", "", "", ""], ["", "", "", ""]]
+        }
+      ]
+    }
+  ]
+}

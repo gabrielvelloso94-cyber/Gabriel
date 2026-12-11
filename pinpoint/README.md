@@ -1,6 +1,6 @@
 # Pinpoint Cafe — Operations Manuals
 
-Three A4 manuals that standardize how every Pinpoint Cafe location runs, in the café's own
+A4 manuals that standardize how every Pinpoint Cafe location runs, in the café's own
 visual identity. Each document is one JSON file in `data/`; one script builds them all.
 
 | Document | Data | Output |
@@ -8,6 +8,7 @@ visual identity. Each document is one JSON file in `data/`; one script builds th
 | Coffee Bar Standards | `data/coffee-bar.json` | `dist/Pinpoint-Cafe-Coffee-Bar-Standards.pdf` |
 | Food, Açaí & Smoothies | `data/kitchen.json` | `dist/Pinpoint-Cafe-Kitchen-Standards.pdf` |
 | Operations & Organization | `data/operations.json` | `dist/Pinpoint-Cafe-Operations-Organization.pdf` |
+| Equipment Maintenance | `data/equipment-maintenance.json` | `dist/Pinpoint-Cafe-Equipment-Maintenance.pdf` |
 
 ## Build
 
@@ -54,3 +55,10 @@ when the block has `sizes`), `steps`, `finish`, `allergens`. Text supports `**bo
 - **Food, Açaí & Smoothies** and **Operations & Organization** — still standard reference
   defaults (the website has no menu). Every recipe, portion, shelf life, cleaning day and
   inventory item needs confirming with the team. Edit the JSON and rebuild.
+- **Equipment Maintenance — draft for team review (Dec 2026).** Equipment confirmed by the
+  user: La Marzocco Linea Classic S EE 2 group, Mahlkönig E65S (espresso), Fellow Opus Gen 2
+  (decaf). Procedures come from the manufacturers' own documents: the Linea Classic S manual and
+  preventive-maintenance checklists and La Marzocco USA's backflush guide (lamarzoccousa.com),
+  the E65S grind-by-time operating and software manuals, and Fellow's Opus 2 guide and
+  safety & maintenance manual. House choices still to confirm: cleaner brands (Cafiza / Grindz),
+  weekly diffuser-screen soak, weekly Opus burr brushing, technician contact.

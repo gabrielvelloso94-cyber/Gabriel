@@ -160,7 +160,7 @@ h3 .hint {{ margin-left: auto; font-family: Jost; font-weight: 400; letter-spaci
 
 .cols {{ display: grid; grid-template-columns: 1fr 1fr; gap: 7mm; }}
 .cols > div > .block:last-child {{ margin-bottom: 0; }}
-.cols.wrapper {{ margin-bottom: 6mm; }}
+.cols.wrapper {{ margin-bottom: 6mm; break-inside: avoid; page-break-inside: avoid; }}
 
 table {{ width: 100%; border-collapse: collapse; }}
 th {{ text-align: left; font-size: 7.3px; font-weight: 700; letter-spacing: .16em;
