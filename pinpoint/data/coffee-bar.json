@@ -430,7 +430,7 @@
               "description": "Same build for all three. Use the powder for the mocha ordered."
             },
             {
-              "name": "Chai Latte",
+              "name": "Chai Latte / Dirty Chai",
               "build": [
                 [
                   "Chai powder",
@@ -447,6 +447,13 @@
                   ]
                 ],
                 [
+                  "Espresso (dirty chai only)",
+                  [
+                    "1–2 shots",
+                    "1–2 shots"
+                  ]
+                ],
+                [
                   "Steamed milk",
                   [
                     "to fill",
@@ -457,10 +464,12 @@
               "steps": [
                 "Add the chai powder to the cup.",
                 "Add a splash of hot water and stir until the powder dissolves.",
+                "**Dirty chai (on request):** pull 1 or 2 espresso shots into the cup and stir.",
                 "Steam milk and pour on top to fill the cup."
               ],
               "finish": "Light dust of cinnamon.",
-              "allergens": "Milk"
+              "allergens": "Milk",
+              "description": "Dirty chai = the same chai latte with 1 or 2 espresso shots, when the guest asks."
             },
             {
               "name": "London Fog",
