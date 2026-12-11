@@ -59,8 +59,36 @@
         {
           "type": "table",
           "heading": "Sign-off",
-          "headers": ["Date", "Opened by", "Fridge °F", "Freezer °F", "Lead initials"],
-          "rows": [["", "", "", "", ""], ["", "", "", "", ""], ["", "", "", "", ""]]
+          "headers": [
+            "Date",
+            "Opened by",
+            "Fridge °F",
+            "Freezer °F",
+            "Lead initials"
+          ],
+          "rows": [
+            [
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
         }
       ]
     },
@@ -75,24 +103,57 @@
               {
                 "type": "table",
                 "heading": "Every hour",
-                "headers": ["Task", "Who"],
+                "headers": [
+                  "Task",
+                  "Who"
+                ],
                 "rows": [
-                  ["Wipe counters, bar and hand-off", "Bar"],
-                  ["Check tables, clear and wipe", "Front"],
-                  ["Restock cups, lids, napkins", "Front"],
-                  ["Check restroom", "Front"],
-                  ["Brew fresh drip (every 30 min)", "Bar"],
-                  ["Restock toppings and fruit", "Kitchen"]
+                  [
+                    "Wipe counters, bar and hand-off",
+                    "Bar"
+                  ],
+                  [
+                    "Check tables, clear and wipe",
+                    "Front"
+                  ],
+                  [
+                    "Restock cups, lids, napkins",
+                    "Front"
+                  ],
+                  [
+                    "Check restroom",
+                    "Front"
+                  ],
+                  [
+                    "Brew fresh drip (every 30 min)",
+                    "Bar"
+                  ],
+                  [
+                    "Restock toppings and fruit",
+                    "Kitchen"
+                  ]
                 ]
               },
               {
                 "type": "table",
                 "heading": "Every 4 hours",
-                "headers": ["Task", "Who"],
+                "headers": [
+                  "Task",
+                  "Who"
+                ],
                 "rows": [
-                  ["Change sanitizer bucket", "Kitchen"],
-                  ["Check and log fridge temps", "Lead"],
-                  ["Take out trash and recycling", "Front"]
+                  [
+                    "Change sanitizer bucket",
+                    "Kitchen"
+                  ],
+                  [
+                    "Check and log fridge temps",
+                    "Lead"
+                  ],
+                  [
+                    "Take out trash and recycling",
+                    "Front"
+                  ]
                 ]
               }
             ],
@@ -203,8 +264,36 @@
         {
           "type": "table",
           "heading": "Sign-off",
-          "headers": ["Date", "Closed by", "Fridge °F", "Freezer °F", "Lead initials"],
-          "rows": [["", "", "", "", ""], ["", "", "", "", ""], ["", "", "", "", ""]]
+          "headers": [
+            "Date",
+            "Closed by",
+            "Fridge °F",
+            "Freezer °F",
+            "Lead initials"
+          ],
+          "rows": [
+            [
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          ]
         }
       ]
     },
@@ -215,28 +304,88 @@
         {
           "type": "table",
           "heading": "Weekly",
-          "headers": ["Task", "Day", "Done by"],
+          "headers": [
+            "Task",
+            "Day",
+            "Done by"
+          ],
           "rows": [
-            ["Clean inside of fridges, throw out old items", "Monday", ""],
-            ["Soak espresso machine gaskets and shower screens", "Tuesday", ""],
-            ["Grinder burr chamber deep clean", "Wednesday", ""],
-            ["Clean ice machine bin and scoop", "Thursday", ""],
-            ["Wipe walls, shelves and under equipment", "Friday", ""],
-            ["Organize dry storage, check dates", "Saturday", ""],
-            ["Wash floor mats, clean drains", "Saturday", ""]
+            [
+              "Clean inside of fridges, throw out old items",
+              "Monday",
+              ""
+            ],
+            [
+              "Soak espresso machine gaskets and shower screens",
+              "Tuesday",
+              ""
+            ],
+            [
+              "Grinder burr chamber deep clean",
+              "Wednesday",
+              ""
+            ],
+            [
+              "Clean ice machine bin and scoop",
+              "Thursday",
+              ""
+            ],
+            [
+              "Wipe walls, shelves and under equipment",
+              "Friday",
+              ""
+            ],
+            [
+              "Organize dry storage, check dates",
+              "Saturday",
+              ""
+            ],
+            [
+              "Wash floor mats, clean drains",
+              "Saturday",
+              ""
+            ]
           ]
         },
         {
           "type": "table",
           "heading": "Monthly",
-          "headers": ["Task", "Week", "Done by"],
+          "headers": [
+            "Task",
+            "Week",
+            "Done by"
+          ],
           "rows": [
-            ["Descale / clean hot water tower and kettle", "Week 1", ""],
-            ["Check and replace water filter (if due)", "Week 1", ""],
-            ["Deep clean freezer, defrost if needed", "Week 2", ""],
-            ["Clean hood, vents and light fixtures", "Week 3", ""],
-            ["Check pest control station / log", "Week 4", ""],
-            ["Calibrate thermometers (ice water = 32 °F)", "Week 4", ""]
+            [
+              "Descale / clean hot water tower and kettle",
+              "Week 1",
+              ""
+            ],
+            [
+              "Check and replace water filter (if due)",
+              "Week 1",
+              ""
+            ],
+            [
+              "Deep clean freezer, defrost if needed",
+              "Week 2",
+              ""
+            ],
+            [
+              "Clean hood, vents and light fixtures",
+              "Week 3",
+              ""
+            ],
+            [
+              "Check pest control station / log",
+              "Week 4",
+              ""
+            ],
+            [
+              "Calibrate thermometers (ice water = 32 °F)",
+              "Week 4",
+              ""
+            ]
           ]
         }
       ]
@@ -249,10 +398,22 @@
           "type": "stats",
           "heading": "Temperatures",
           "items": [
-            { "value": "≤ 41 °F", "label": "Fridge" },
-            { "value": "≤ 0 °F", "label": "Freezer" },
-            { "value": "≥ 135 °F", "label": "Hot holding" },
-            { "value": "165 °F", "label": "Reheat" }
+            {
+              "value": "≤ 41 °F",
+              "label": "Fridge"
+            },
+            {
+              "value": "≤ 0 °F",
+              "label": "Freezer"
+            },
+            {
+              "value": "≥ 135 °F",
+              "label": "Hot holding"
+            },
+            {
+              "value": "165 °F",
+              "label": "Reheat"
+            }
           ]
         },
         {
@@ -292,24 +453,56 @@
                 "type": "table",
                 "heading": "Sanitizer",
                 "rows": [
-                  ["Type", "Quat (as used in store)"],
-                  ["Strength", "**200–400 ppm** (test strip)"],
-                  ["Change", "Every **4 hours** or when dirty"],
-                  ["Wiping cloths", "Kept **in** the bucket, not on the counter"]
+                  [
+                    "Type",
+                    "Quat (as used in store)"
+                  ],
+                  [
+                    "Strength",
+                    "**200–400 ppm** (test strip)"
+                  ],
+                  [
+                    "Change",
+                    "Every **4 hours** or when dirty"
+                  ],
+                  [
+                    "Wiping cloths",
+                    "Kept **in** the bucket, not on the counter"
+                  ]
                 ]
               },
               {
                 "type": "table",
                 "heading": "Allergens on our menu",
-                "headers": ["Allergen", "Where"],
+                "headers": [
+                  "Allergen",
+                  "Where"
+                ],
                 "rows": [
-                  ["Milk", "Milk drinks, cream cheese, yogurt, cheese"],
-                  ["Peanut / Tree nuts", "Peanut butter, almond milk, granola"],
-                  ["Wheat", "Bread, bagels, tortillas"],
-                  ["Egg", "Burrito"],
-                  ["Fish", "Smoked salmon"],
-                  ["Sesame", "Everything seasoning"],
-                  ["Soy", "Soy milk"]
+                  [
+                    "Milk",
+                    "Milk drinks, cream cheese, yogurt, cheese"
+                  ],
+                  [
+                    "Peanut / Tree nuts",
+                    "Peanut butter, almond milk, granola"
+                  ],
+                  [
+                    "Wheat",
+                    "Bread, bagels, tortillas"
+                  ],
+                  [
+                    "Egg",
+                    "Burrito"
+                  ],
+                  [
+                    "Fish",
+                    "Smoked salmon"
+                  ],
+                  [
+                    "Sesame",
+                    "Everything seasoning"
+                  ]
                 ]
               }
             ]
@@ -329,10 +522,22 @@
                 "type": "table",
                 "heading": "Every label shows",
                 "rows": [
-                  ["Item", "What it is (\"Sliced strawberries\")"],
-                  ["Made", "Date and time it was prepped or opened"],
-                  ["Use by", "Date it must be used or thrown out"],
-                  ["By", "Your initials"]
+                  [
+                    "Item",
+                    "What it is (\"Sliced strawberries\")"
+                  ],
+                  [
+                    "Made",
+                    "Date and time it was prepped or opened"
+                  ],
+                  [
+                    "Use by",
+                    "Date it must be used or thrown out"
+                  ],
+                  [
+                    "By",
+                    "Your initials"
+                  ]
                 ]
               },
               {
@@ -350,12 +555,27 @@
               {
                 "type": "table",
                 "heading": "Fridge: top to bottom",
-                "headers": ["Shelf", "What goes there"],
+                "headers": [
+                  "Shelf",
+                  "What goes there"
+                ],
                 "rows": [
-                  ["Top", "Ready-to-eat: prepped fruit, avocado mix, cold brew"],
-                  ["Middle", "Dairy: milk, yogurt, cream cheese, cheese"],
-                  ["Lower", "Smoked salmon, cooked bacon"],
-                  ["Bottom", "Raw eggs (never above ready-to-eat food)"]
+                  [
+                    "Top",
+                    "Ready-to-eat: prepped fruit, avocado mix, cold brew"
+                  ],
+                  [
+                    "Middle",
+                    "Dairy: milk, yogurt, cream cheese, cheese"
+                  ],
+                  [
+                    "Lower",
+                    "Smoked salmon, cooked bacon"
+                  ],
+                  [
+                    "Bottom",
+                    "Raw eggs (never above ready-to-eat food)"
+                  ]
                 ]
               },
               {
@@ -417,22 +637,112 @@
         {
           "type": "table",
           "heading": "Inventory sheet",
-          "headers": ["Item", "Unit", "Par", "On hand", "Order"],
+          "headers": [
+            "Item",
+            "Unit",
+            "Par",
+            "On hand",
+            "Order"
+          ],
           "rows": [
-            ["Espresso beans", "5 lb bag", "", "", ""],
-            ["Drip coffee beans", "5 lb bag", "", "", ""],
-            ["Whole milk", "gallon", "", "", ""],
-            ["Oat milk", "carton", "", "", ""],
-            ["Almond milk", "carton", "", "", ""],
-            ["Açaí packs", "case", "", "", ""],
-            ["Avocados", "case", "", "", ""],
-            ["Sourdough", "loaf", "", "", ""],
-            ["Bagels", "dozen", "", "", ""],
-            ["Granola", "bag", "", "", ""],
-            ["12 oz cups / lids", "sleeve", "", "", ""],
-            ["16 oz cups / lids", "sleeve", "", "", ""],
-            ["", "", "", "", ""],
-            ["", "", "", "", ""]
+            [
+              "Espresso beans",
+              "5 lb bag",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Drip coffee beans",
+              "5 lb bag",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Whole milk",
+              "gallon",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Oat milk",
+              "carton",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Almond milk",
+              "carton",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Açaí packs",
+              "case",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Avocados",
+              "case",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Sourdough",
+              "loaf",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Bagels",
+              "dozen",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Granola",
+              "bag",
+              "",
+              "",
+              ""
+            ],
+            [
+              "12 oz cups / lids",
+              "sleeve",
+              "",
+              "",
+              ""
+            ],
+            [
+              "16 oz cups / lids",
+              "sleeve",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
           ]
         }
       ]

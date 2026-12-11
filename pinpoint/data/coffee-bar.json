@@ -121,7 +121,7 @@
                     "**140–155 °F**"
                   ],
                   [
-                    "Oat / almond / soy",
+                    "Oat / almond",
                     "**130–140 °F** (burns above)"
                   ],
                   [
@@ -155,7 +155,7 @@
                     "Thick, airy (~½ in or more)"
                   ],
                   [
-                    "Chai / Matcha latte",
+                    "Chai / Matcha / London Fog",
                     "Same as latte"
                   ]
                 ]
@@ -315,6 +315,27 @@
               "allergens": "Milk"
             },
             {
+              "name": "Flat White",
+              "tag": "8 oz only",
+              "build": [
+                [
+                  "Double shot",
+                  "2 oz"
+                ],
+                [
+                  "Steamed milk, very thin foam",
+                  "~6 oz"
+                ]
+              ],
+              "steps": [
+                "Pull the shot into the 8 oz cup.",
+                "Steam milk with **very little foam**: silky, not airy.",
+                "Pour to fill, finishing with a small heart or tulip."
+              ],
+              "finish": "Thin, glossy layer of foam. Stronger coffee taste than a latte.",
+              "allergens": "Milk"
+            },
+            {
               "name": "Latte",
               "build": [
                 [
@@ -442,6 +463,40 @@
               "allergens": "Milk"
             },
             {
+              "name": "London Fog",
+              "tag": "16 oz",
+              "build": [
+                [
+                  "Earl Grey tea bags",
+                  "2 bags"
+                ],
+                [
+                  "Boiling water",
+                  "~8 oz"
+                ],
+                [
+                  "Vanilla syrup",
+                  "2 pumps"
+                ],
+                [
+                  "Steamed milk (guest's choice)",
+                  "to fill"
+                ],
+                [
+                  "Honey",
+                  "1 drizzle"
+                ]
+              ],
+              "steps": [
+                "**Steep the tea.** Put the Earl Grey tea bags in the 16 oz cup. Pour the boiling water over them, cover the cup to keep the heat in, and steep for **2–3 minutes**.",
+                "**Steam the milk** of the guest's choice to latte texture.",
+                "**Flavor the base.** Remove and throw out the tea bags, then add the vanilla syrup (**2 pumps**).",
+                "**Combine and serve.** Pour the steamed milk into the tea."
+              ],
+              "finish": "A drizzle of honey on top.",
+              "allergens": "Milk"
+            },
+            {
               "name": "Matcha Latte",
               "build": [
                 [
@@ -479,18 +534,19 @@
               "name": "Drip Coffee",
               "build": [
                 [
-                  "Fresh brewed coffee",
-                  [
-                    "12 oz",
-                    "16 oz"
-                  ]
+                  "Ground coffee, full batch (L)",
+                  "4.5 oz"
+                ],
+                [
+                  "Ground coffee, half batch (S)",
+                  "2.25 oz"
                 ]
               ],
               "steps": [
-                "Check the brew time on the airpot label.",
+                "Weigh the ground coffee into the basket with a coffee filter: **4.5 oz** for a full batch, **2.25 oz** for a half batch.",
+                "Press **L** (large) on the machine for a full batch, or **S** (small) for a half batch.",
                 "Pour, leaving room for cream if asked."
-              ],
-              "finish": "Brewed coffee is good for **30 minutes**. After that, dump and brew fresh."
+              ]
             }
           ]
         }
