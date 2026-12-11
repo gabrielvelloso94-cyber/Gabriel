@@ -43,8 +43,13 @@ when the block has `sizes`), `steps`, `finish`, `allergens`. Text supports `**bo
 
 ## Status
 
-The website has no menu, so **all recipes, portions, prices-free specs and shelf lives are
-standard reference defaults**, not Pinpoint's confirmed numbers. To confirm with the team:
-espresso recipe (18 g → 36 g, 25–30 s), syrup pumps, cold brew batch, the açaí base, every
-food and smoothie card, the menu items themselves, the prep list shelf lives, the cleaning
-days and the inventory items/pars. Edit the JSON and rebuild.
+- **Coffee Bar Standards — reviewed and confirmed by the team (Dec 2026).** House rules now in
+  it: dose follows the store's basket size (1 : 2 ratio); 12 oz = 2 pumps / 16 oz = 3 pumps of
+  syrup; mocha (regular / white / Mexican) and chai are powders, ¾ scoop (12 oz) / 1 full flat
+  scoop (16 oz); matcha 4.5 g to 45 ml water at 170 °F (75 °C), some stores pre-batch; no soy
+  milk; Flat White 8 oz only; London Fog with 1 Earl Grey bag; dirty chai = 1–2 shots on
+  request; drip coffee batch 4.5 oz (L) / 2.25 oz (S); iced drinks 16 oz only, cup 75% ice;
+  cold brew comes in kegs, on tap. No holding-time rules on the bar.
+- **Food, Açaí & Smoothies** and **Operations & Organization** — still standard reference
+  defaults (the website has no menu). Every recipe, portion, shelf life, cleaning day and
+  inventory item needs confirming with the team. Edit the JSON and rebuild.
