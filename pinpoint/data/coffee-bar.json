@@ -4,13 +4,13 @@
   "title": "Coffee Bar Standards",
   "footer": "Coffee Bar Standards",
   "edition": "Barista Team · Edition 1",
-  "coverPhoto": "lox-toast-latte.jpg",
+  "coverPhoto": "espresso-latte-tray.jpg",
   "intro": "Every drink at Pinpoint should taste the same no matter who makes it or which location you walk into. This manual is the house standard: the espresso recipe, the milk, and the build for every drink on the bar. Follow it step by step, and when in doubt, ask your lead.",
   "chapters": [
     {
       "title": "Espresso",
       "subtitle": "The house shot every drink is built on. Check it at opening and every time the grind changes.",
-      "photo": "lox-toast-latte.jpg",
+      "photo": "espresso-latte-tray-close.jpg",
       "blocks": [
         {
           "type": "stats",
