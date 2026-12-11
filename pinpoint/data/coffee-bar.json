@@ -476,8 +476,8 @@
               "tag": "16 oz",
               "build": [
                 [
-                  "Earl Grey tea bags",
-                  "2 bags"
+                  "Earl Grey tea bag",
+                  "1 bag"
                 ],
                 [
                   "Boiling water",
@@ -497,9 +497,9 @@
                 ]
               ],
               "steps": [
-                "**Steep the tea.** Put the Earl Grey tea bags in the 16 oz cup. Pour the boiling water over them, cover the cup to keep the heat in, and steep for **2–3 minutes**.",
+                "**Steep the tea.** Put the Earl Grey tea bag in the 16 oz cup. Pour the boiling water over it, cover the cup to keep the heat in, and steep for **2–3 minutes**.",
                 "**Steam the milk** of the guest's choice to latte texture.",
-                "**Flavor the base.** Remove and throw out the tea bags, then add the vanilla syrup (**2 pumps**).",
+                "**Flavor the base.** Remove and throw out the tea bag, then add the vanilla syrup (**2 pumps**).",
                 "**Combine and serve.** Pour the steamed milk into the tea."
               ],
               "finish": "A drizzle of honey on top.",
@@ -833,10 +833,6 @@
                   [
                     "Cold brew concentrate",
                     "**7 days** refrigerated"
-                  ],
-                  [
-                    "Brewed drip coffee",
-                    "**30 min** in the airpot"
                   ],
                   [
                     "Milk (opened)",
