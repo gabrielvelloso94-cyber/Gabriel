@@ -60,5 +60,7 @@ when the block has `sizes`), `steps`, `finish`, `allergens`. Text supports `**bo
   (decaf). Procedures come from the manufacturers' own documents: the Linea Classic S manual and
   preventive-maintenance checklists and La Marzocco USA's backflush guide (lamarzoccousa.com),
   the E65S grind-by-time operating and software manuals, and Fellow's Opus 2 guide and
-  safety & maintenance manual. House choices still to confirm: cleaner brands (Cafiza / Grindz),
+  safety & maintenance manual. The E65S weekly deep clean (grind chamber and anti-static flap)
+  follows the video the user supplied, Fireheart Coffee's "Mahlkonig E65 and E80 Weekly Clean
+  Tutorial" (youtu.be/y-5u1iori6I), transcribed from its captions. House choices still to confirm: cleaner brands (Cafiza / Grindz),
   weekly diffuser-screen soak, weekly Opus burr brushing, technician contact.

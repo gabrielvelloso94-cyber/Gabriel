@@ -31,7 +31,7 @@
             ["Every night", "Detergent backflush · soak portafilters and baskets · clean drain tray", "Clean the bean hopper · brush outlet", "Brush chute · wipe outside and catch cup"],
             ["Every 2–5 days", "—", "Grinder cleaner (Grindz)", "—"],
             ["Twice a week", "Clean the drain well", "—", "—"],
-            ["Weekly", "Soak diffuser screens", "Wipe casing and drip tray", "Brush the burrs"],
+            ["Weekly", "Soak diffuser screens", "Deep clean chamber & flap; wipe casing", "Brush the burrs"],
             ["Every 3 months", "Technician service", "—", "Grinder cleaner (Grindz)"]
           ]
         },
@@ -313,14 +313,6 @@
                   "Grind the **same amount of coffee** to clear any residue. Throw it out.",
                   "Set the grind back to your espresso setting and re-dial."
                 ]
-              },
-              {
-                "type": "list",
-                "heading": "Weekly",
-                "items": [
-                  "Pull out the drip tray and wipe it and the casing with a damp cloth.",
-                  "Lift the grinder **by the body, with both hands**, and clean the counter underneath."
-                ]
               }
             ],
             [
@@ -345,6 +337,58 @@
                   ["Dose is inconsistent", "Clean the outlet. Run at **8** to clear packed coffee, then re-dial."],
                   ["Can't grind fine enough", "Burrs are worn. Call the supplier."],
                   ["Grounds miss the basket center", "Realign the outlet with the portafilter."]
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "type": "cols",
+          "columns": [
+            [
+              {
+                "type": "steps",
+                "heading": "Weekly: deep clean",
+                "hint": "chamber & anti-static flap, ~3 min",
+                "items": [
+                  "**Tools:** T20 Torx (or a flat screwdriver), nylon brush, vacuum, paper towel.",
+                  "Close the hopper **sliding gate**. Put a cup under the outlet and press the **manual grind button** (top left) until the chamber runs empty.",
+                  "Turn the grinder **off** with the switch on the back and unplug it.",
+                  "Remove the hopper (locking screw, turn counterclockwise, lift off).",
+                  "**Loosen** the two screws on top of the grind chamber. Do not take them out.",
+                  "Hold the cover by both sides, **twist and lift** it off.",
+                  "Check nothing (screws, parts) fell inside, then **vacuum** out the loose coffee.",
+                  "Gently pull out the **anti-static flap** at the front (2 pieces). Keep them together so they don't get lost.",
+                  "Brush and wipe the coffee build-up off both pieces with paper towel. Check the metal part too.",
+                  "Refit the flap **the right way round**, then push it down gently. Brush out any grounds left.",
+                  "Refit the cover with the **triangle at the back**, twist it closed and tighten the screws.",
+                  "Refit the hopper, open the gate, switch on. Check the dose on the scale and pull a test shot."
+                ]
+              }
+            ],
+            [
+              {
+                "type": "callout",
+                "kind": "warning",
+                "label": "Anti-static flap",
+                "items": [
+                  "Coffee must pass **through the metal piece and hit the flap** on its way out. That is what breaks up clumps.",
+                  "Fitted backwards = **clumpy, messy coffee** and a risk of damaging the grinder.",
+                  "Ask your lead to show you the correct position before doing this alone."
+                ]
+              },
+              {
+                "type": "callout",
+                "kind": "tip",
+                "label": "Vacuum after the cover is off",
+                "text": "On the E65S, only vacuum once the cover is removed, so the small silicone flap at the top of the grinder is not sucked up."
+              },
+              {
+                "type": "list",
+                "heading": "Also weekly",
+                "items": [
+                  "Pull out the drip tray and wipe it and the casing with a damp cloth.",
+                  "Lift the grinder **by the body, with both hands**, and clean the counter underneath."
                 ]
               }
             ]
@@ -486,7 +530,7 @@
                 "Linea: soak diffuser screens (weekly)",
                 "Linea: clean drain well (2× week)",
                 "E65S: grinder cleaner (every 2–5 days)",
-                "E65S: wipe casing and drip tray (weekly)",
+                "E65S: deep clean chamber & anti-static flap, wipe casing (weekly)",
                 "Opus: brush the burrs (weekly)",
                 "Opus: grinder cleaner (every 3 months)",
                 "Water filter: check change date",
